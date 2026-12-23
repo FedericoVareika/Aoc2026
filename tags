@@ -1,0 +1,1136 @@
+!_TAG_FILE_FORMAT	2	/extended format; --format=1 will not append ;" to lines/
+!_TAG_FILE_SORTED	1	/0=unsorted, 1=sorted, 2=foldcase/
+!_TAG_PROGRAM_AUTHOR	Darren Hiebert	/dhiebert@users.sourceforge.net/
+!_TAG_PROGRAM_NAME	Exuberant Ctags	//
+!_TAG_PROGRAM_URL	http://ctags.sourceforge.net	/official site/
+!_TAG_PROGRAM_VERSION	5.9~svn20110310	//
+ACCRND	src/third_party/xxHash/xxhash.h	4353;"	d
+ACC_NB	src/third_party/xxHash/xxhash.h	4902;"	d
+AOC_H	src/aoc.h	2;"	d
+ARENA_HEADER_SIZE	src/base/base_arena.h	8;"	d
+Arena	src/base/base_arena.h	/^struct Arena {$/;"	s
+Arena	src/base/base_arena.h	/^typedef struct Arena Arena;$/;"	t	typeref:struct:Arena
+ArenaParams	src/base/base_arena.h	/^struct ArenaParams {$/;"	s
+ArenaParams	src/base/base_arena.h	/^typedef struct ArenaParams ArenaParams;$/;"	t	typeref:struct:ArenaParams
+ArenaPushParams	src/base/base_arena.h	/^struct ArenaPushParams {$/;"	s
+ArenaPushParams	src/base/base_arena.h	/^typedef struct ArenaPushParams ArenaPushParams;$/;"	t	typeref:struct:ArenaPushParams
+Args	src/aoc.h	/^struct Args {$/;"	s
+Args	src/aoc.h	/^typedef struct Args Args;$/;"	t	typeref:struct:Args
+BASE_BITMAP_H	src/base/base_bitmap.h	2;"	d
+BASE_CORE_H	src/base/base_core.h	2;"	d
+BASE_FILE_H	src/base/base_file.h	2;"	d
+BASE_INTRINSICS_H	src/base/base_intrinsics.h	2;"	d
+BASE_MEMORY_H	src/base/base_memory.h	2;"	d
+BASE_PERF_H	src/base/base_perf.h	2;"	d
+BASE_STRING_H	src/base/base_string.h	2;"	d
+BYTE	src/third_party/xxHash/xxhash.h	2573;"	d
+Bitmap1d	src/base/base_bitmap.h	/^} Bitmap1d;$/;"	t	typeref:struct:__anon30
+Bitmap2d	src/base/base_bitmap.h	/^} Bitmap2d;$/;"	t	typeref:struct:__anon31
+COMPILER_CLANG	src/base/base_core.h	11;"	d
+COMPILER_GCC	src/base/base_core.h	9;"	d
+DLL_Insert	src/base/base_core.h	133;"	d
+DLL_Insert_NP	src/base/base_core.h	131;"	d
+DLL_Insert_NP_nil	src/base/base_core.h	123;"	d
+DLL_Insert_nil	src/base/base_core.h	132;"	d
+DLL_PushBack	src/base/base_core.h	138;"	d
+DLL_PushBack_NP	src/base/base_core.h	136;"	d
+DLL_PushBack_NP_nil	src/base/base_core.h	135;"	d
+DLL_PushBack_nil	src/base/base_core.h	137;"	d
+DLL_PushFront	src/base/base_core.h	142;"	d
+DLL_PushFront_NP_nil	src/base/base_core.h	140;"	d
+DLL_PushFront_nil	src/base/base_core.h	141;"	d
+DLL_Remove	src/base/base_core.h	153;"	d
+DLL_Remove_NP_nil	src/base/base_core.h	144;"	d
+DLL_Remove_nil	src/base/base_core.h	152;"	d
+DeferLoop	src/base/base_core.h	177;"	d
+F32_INF	src/base/base_intrinsics.h	6;"	d
+FindBitResult	src/base/base_intrinsics.h	/^} FindBitResult; $/;"	t	typeref:struct:__anon34
+I32_MAX	src/base/base_core.h	58;"	d
+I64_MAX	src/base/base_core.h	59;"	d
+IdMap	src/day1.c	/^struct IdMap {$/;"	s	file:
+IdMap	src/day1.c	/^typedef struct IdMap IdMap;$/;"	t	typeref:struct:IdMap	file:
+IdNode	src/day1.c	/^struct IdNode {$/;"	s	file:
+IdNode	src/day1.c	/^typedef struct IdNode IdNode;$/;"	t	typeref:struct:IdNode	file:
+IdSlot	src/day1.c	/^struct IdSlot {$/;"	s	file:
+IdSlot	src/day1.c	/^typedef struct IdSlot IdSlot;$/;"	t	typeref:struct:IdSlot	file:
+IsNil	src/base/base_core.h	100;"	d
+OS_LINUX	src/base/base_core.h	18;"	d
+OS_MAC	src/base/base_core.h	20;"	d
+OS_WINDOWS	src/base/base_core.h	16;"	d
+PI	src/base/base_core.h	85;"	d
+PRIME32_1	src/third_party/xxHash/xxhash.h	2925;"	d
+PRIME32_2	src/third_party/xxHash/xxhash.h	2926;"	d
+PRIME32_3	src/third_party/xxHash/xxhash.h	2927;"	d
+PRIME32_4	src/third_party/xxHash/xxhash.h	2928;"	d
+PRIME32_5	src/third_party/xxHash/xxhash.h	2929;"	d
+PRIME64_1	src/third_party/xxHash/xxhash.h	3476;"	d
+PRIME64_2	src/third_party/xxHash/xxhash.h	3477;"	d
+PRIME64_3	src/third_party/xxHash/xxhash.h	3478;"	d
+PRIME64_4	src/third_party/xxHash/xxhash.h	3479;"	d
+PRIME64_5	src/third_party/xxHash/xxhash.h	3480;"	d
+PRIME_MX1	src/third_party/xxHash/xxhash.h	/^static const xxh_u64 PRIME_MX1 = 0x165667919E3779F9ULL;  \/*!< 0b0001011001010110011001111001000110011110001101110111100111111001 *\/$/;"	v
+PRIME_MX2	src/third_party/xxHash/xxhash.h	/^static const xxh_u64 PRIME_MX2 = 0x9FB21C651E98DF25ULL;  \/*!< 0b1001111110110010000111000110010100011110100110001101111100100101 *\/$/;"	v
+PROCESS1	src/third_party/xxHash/xxhash.h	3156;"	d
+PROCESS1_64	src/third_party/xxHash/xxhash.h	3652;"	d
+PROCESS4	src/third_party/xxHash/xxhash.h	3157;"	d
+PROCESS4_64	src/third_party/xxHash/xxhash.h	3653;"	d
+PROCESS8_64	src/third_party/xxHash/xxhash.h	3654;"	d
+QueuePop	src/base/base_core.h	116;"	d
+QueuePop_N	src/base/base_core.h	114;"	d
+QueuePop_N_nil	src/base/base_core.h	109;"	d
+QueuePop_nil	src/base/base_core.h	118;"	d
+QueuePush	src/base/base_core.h	115;"	d
+QueuePush_N	src/base/base_core.h	113;"	d
+QueuePush_N_nil	src/base/base_core.h	105;"	d
+QueuePush_nil	src/base/base_core.h	117;"	d
+R2_INF	src/base/base_math.h	130;"	d
+Rect2	src/base/base_math.h	/^} Rect2;$/;"	t	typeref:struct:__anon22
+Rng2f32	src/base/base_math.h	/^} Rng2f32;$/;"	t	typeref:struct:__anon10
+Rng2u	src/base/base_math.h	/^} Rng2u;$/;"	t	typeref:struct:__anon26
+Rng2u64	src/base/base_math.h	/^} Rng2u64;$/;"	t	typeref:struct:__anon7
+S	src/base/base_string.h	20;"	d
+S8	src/base/base_string.h	21;"	d
+SLL_Insert_N_nil	src/base/base_core.h	159;"	d
+SLL_PushBack	src/base/base_core.h	168;"	d
+SLL_PushBack_N_nil	src/base/base_core.h	166;"	d
+SLL_PushBack_nil	src/base/base_core.h	167;"	d
+SLL_PushFront	src/base/base_core.h	172;"	d
+SLL_PushFront_N_nil	src/base/base_core.h	170;"	d
+SLL_PushFront_nil	src/base/base_core.h	171;"	d
+STRIPE_LEN	src/third_party/xxHash/xxhash.h	4901;"	d
+String8	src/base/base_string.h	/^} String8;$/;"	t	typeref:struct:__anon35
+THREAD_CONTEXT_H	src/thread_context/thread_context.h	2;"	d
+THREAD_CONTEXT_INC_H	src/thread_context/thread_context_inc.h	2;"	d
+T_Context	src/thread_context/thread_context.h	/^struct T_Context {$/;"	s
+T_Context	src/thread_context/thread_context.h	/^typedef struct T_Context T_Context;$/;"	t	typeref:struct:T_Context
+Temp	src/base/base_arena.h	/^struct Temp {$/;"	s
+Temp	src/base/base_arena.h	/^typedef struct Temp Temp;$/;"	t	typeref:struct:Temp
+ThreadContext	src/base/base_core.h	/^} ThreadContext;$/;"	t	typeref:struct:__anon33
+U32	src/third_party/xxHash/xxhash.h	2575;"	d
+U32_MAX	src/base/base_core.h	60;"	d
+U64	src/third_party/xxHash/xxhash.h	3340;"	d
+U64_MAX	src/base/base_core.h	61;"	d
+U8	src/third_party/xxHash/xxhash.h	2574;"	d
+UTF8_REPLACEMENT_CHARACTER	src/base/base_string.c	241;"	d	file:
+UnicodeCodepoint	src/base/base_string.h	/^} UnicodeCodepoint;$/;"	t	typeref:struct:__anon36
+V2	src/base/base_math.h	4;"	d
+V2_INF	src/base/base_math.h	103;"	d
+V2_NEG_INF	src/base/base_math.h	104;"	d
+V3	src/base/base_math.h	41;"	d
+V4	src/base/base_math.h	/^            v4 V4;$/;"	m	struct:__anon22::__anon23::__anon25
+V4	src/base/base_math.h	52;"	d
+VARED_ARENA_H	src/base/base_arena.h	2;"	d
+VARED_MATH_H	src/base/base_math.h	2;"	d
+XXH128	src/third_party/xxHash/xxhash.h	/^XXH128(XXH_NOESCAPE const void* input, size_t len, XXH64_hash_t seed)$/;"	f
+XXH128	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH_PUREF XXH128_hash_t XXH128(XXH_NOESCAPE const void* data, size_t len, XXH64_hash_t seed);$/;"	p
+XXH128	src/third_party/xxHash/xxhash.h	399;"	d
+XXH128	src/third_party/xxHash/xxhash.h	501;"	d
+XXH128_canonicalFromHash	src/third_party/xxHash/xxhash.h	/^XXH128_canonicalFromHash(XXH_NOESCAPE XXH128_canonical_t* dst, XXH128_hash_t hash)$/;"	f
+XXH128_canonicalFromHash	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API void XXH128_canonicalFromHash(XXH_NOESCAPE XXH128_canonical_t* dst, XXH128_hash_t hash);$/;"	p
+XXH128_canonicalFromHash	src/third_party/xxHash/xxhash.h	411;"	d
+XXH128_canonicalFromHash	src/third_party/xxHash/xxhash.h	514;"	d
+XXH128_canonical_t	src/third_party/xxHash/xxhash.h	/^typedef struct { unsigned char digest[sizeof(XXH128_hash_t)]; } XXH128_canonical_t;$/;"	t	typeref:struct:__anon41
+XXH128_canonical_t	src/third_party/xxHash/xxhash.h	430;"	d
+XXH128_cmp	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH_PUREF int XXH128_cmp(XXH_NOESCAPE const void* h128_1, XXH_NOESCAPE const void* h128_2);$/;"	p
+XXH128_cmp	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API int XXH128_cmp(XXH_NOESCAPE const void* h128_1, XXH_NOESCAPE const void* h128_2)$/;"	f
+XXH128_cmp	src/third_party/xxHash/xxhash.h	410;"	d
+XXH128_cmp	src/third_party/xxHash/xxhash.h	513;"	d
+XXH128_hashFromCanonical	src/third_party/xxHash/xxhash.h	/^XXH128_hashFromCanonical(XXH_NOESCAPE const XXH128_canonical_t* src)$/;"	f
+XXH128_hashFromCanonical	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH_PUREF XXH128_hash_t XXH128_hashFromCanonical(XXH_NOESCAPE const XXH128_canonical_t* src);$/;"	p
+XXH128_hashFromCanonical	src/third_party/xxHash/xxhash.h	412;"	d
+XXH128_hashFromCanonical	src/third_party/xxHash/xxhash.h	515;"	d
+XXH128_hash_t	src/third_party/xxHash/xxhash.h	/^} XXH128_hash_t;$/;"	t	typeref:struct:__anon40
+XXH128_hash_t	src/third_party/xxHash/xxhash.h	437;"	d
+XXH128_isEqual	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH_PUREF int XXH128_isEqual(XXH128_hash_t h1, XXH128_hash_t h2);$/;"	p
+XXH128_isEqual	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API int XXH128_isEqual(XXH128_hash_t h1, XXH128_hash_t h2)$/;"	f
+XXH128_isEqual	src/third_party/xxHash/xxhash.h	409;"	d
+XXH128_isEqual	src/third_party/xxHash/xxhash.h	512;"	d
+XXH128_mix32B	src/third_party/xxHash/xxhash.h	/^XXH128_mix32B(XXH128_hash_t acc, const xxh_u8* input_1, const xxh_u8* input_2,$/;"	f
+XXH32	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH32_hash_t XXH32 (const void* input, size_t len, XXH32_hash_t seed)$/;"	f
+XXH32	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH_PUREF XXH32_hash_t XXH32 (const void* input, size_t length, XXH32_hash_t seed);$/;"	p
+XXH32	src/third_party/xxHash/xxhash.h	365;"	d
+XXH32	src/third_party/xxHash/xxhash.h	465;"	d
+XXH32_ENDJMP	src/third_party/xxHash/xxhash.h	2264;"	d
+XXH32_ENDJMP	src/third_party/xxHash/xxhash.h	2339;"	d
+XXH32_avalanche	src/third_party/xxHash/xxhash.h	/^static xxh_u32 XXH32_avalanche(xxh_u32 hash)$/;"	f
+XXH32_canonicalFromHash	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API void XXH32_canonicalFromHash(XXH32_canonical_t* dst, XXH32_hash_t hash)$/;"	f
+XXH32_canonicalFromHash	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API void XXH32_canonicalFromHash(XXH32_canonical_t* dst, XXH32_hash_t hash);$/;"	p
+XXH32_canonicalFromHash	src/third_party/xxHash/xxhash.h	372;"	d
+XXH32_canonicalFromHash	src/third_party/xxHash/xxhash.h	472;"	d
+XXH32_canonical_t	src/third_party/xxHash/xxhash.h	/^} XXH32_canonical_t;$/;"	t	typeref:struct:__anon38
+XXH32_canonical_t	src/third_party/xxHash/xxhash.h	428;"	d
+XXH32_consumeLong	src/third_party/xxHash/xxhash.h	/^XXH32_consumeLong($/;"	f
+XXH32_copyState	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API void XXH32_copyState(XXH32_state_t* dstState, const XXH32_state_t* srcState)$/;"	f
+XXH32_copyState	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API void XXH32_copyState(XXH32_state_t* dst_state, const XXH32_state_t* src_state);$/;"	p
+XXH32_copyState	src/third_party/xxHash/xxhash.h	371;"	d
+XXH32_copyState	src/third_party/xxHash/xxhash.h	471;"	d
+XXH32_createState	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH32_state_t* XXH32_createState(void)$/;"	f
+XXH32_createState	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH_MALLOCF XXH32_state_t* XXH32_createState(void);$/;"	p
+XXH32_createState	src/third_party/xxHash/xxhash.h	366;"	d
+XXH32_createState	src/third_party/xxHash/xxhash.h	466;"	d
+XXH32_digest	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH32_hash_t XXH32_digest(const XXH32_state_t* state)$/;"	f
+XXH32_digest	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH_PUREF XXH32_hash_t XXH32_digest (const XXH32_state_t* statePtr);$/;"	p
+XXH32_digest	src/third_party/xxHash/xxhash.h	370;"	d
+XXH32_digest	src/third_party/xxHash/xxhash.h	470;"	d
+XXH32_endian_align	src/third_party/xxHash/xxhash.h	/^XXH32_endian_align(const xxh_u8* input, size_t len, xxh_u32 seed, XXH_alignment align)$/;"	f
+XXH32_finalize	src/third_party/xxHash/xxhash.h	/^XXH32_finalize(xxh_u32 hash, const xxh_u8* ptr, size_t len, XXH_alignment align)$/;"	f
+XXH32_freeState	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH_errorcode  XXH32_freeState(XXH32_state_t* statePtr);$/;"	p
+XXH32_freeState	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH_errorcode XXH32_freeState(XXH32_state_t* statePtr)$/;"	f
+XXH32_freeState	src/third_party/xxHash/xxhash.h	367;"	d
+XXH32_freeState	src/third_party/xxHash/xxhash.h	467;"	d
+XXH32_hashFromCanonical	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH32_hash_t XXH32_hashFromCanonical(const XXH32_canonical_t* src)$/;"	f
+XXH32_hashFromCanonical	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH_PUREF XXH32_hash_t XXH32_hashFromCanonical(const XXH32_canonical_t* src);$/;"	p
+XXH32_hashFromCanonical	src/third_party/xxHash/xxhash.h	373;"	d
+XXH32_hashFromCanonical	src/third_party/xxHash/xxhash.h	473;"	d
+XXH32_hash_t	src/third_party/xxHash/xxhash.h	/^      typedef unsigned int XXH32_hash_t;$/;"	t
+XXH32_hash_t	src/third_party/xxHash/xxhash.h	/^      typedef unsigned long XXH32_hash_t;$/;"	t
+XXH32_hash_t	src/third_party/xxHash/xxhash.h	/^    typedef uint32_t XXH32_hash_t;$/;"	t
+XXH32_hash_t	src/third_party/xxHash/xxhash.h	/^typedef uint32_t XXH32_hash_t;$/;"	t
+XXH32_initAccs	src/third_party/xxHash/xxhash.h	/^XXH32_initAccs(xxh_u32 *acc, xxh_u32 seed)$/;"	f
+XXH32_mergeAccs	src/third_party/xxHash/xxhash.h	/^XXH32_mergeAccs(const xxh_u32 *acc)$/;"	f
+XXH32_reset	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH_errorcode XXH32_reset  (XXH32_state_t* statePtr, XXH32_hash_t seed);$/;"	p
+XXH32_reset	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH_errorcode XXH32_reset(XXH32_state_t* statePtr, XXH32_hash_t seed)$/;"	f
+XXH32_reset	src/third_party/xxHash/xxhash.h	368;"	d
+XXH32_reset	src/third_party/xxHash/xxhash.h	468;"	d
+XXH32_round	src/third_party/xxHash/xxhash.h	/^static xxh_u32 XXH32_round(xxh_u32 acc, xxh_u32 input)$/;"	f
+XXH32_state_s	src/third_party/xxHash/xxhash.h	/^struct XXH32_state_s {$/;"	s
+XXH32_state_s	src/third_party/xxHash/xxhash.h	431;"	d
+XXH32_state_t	src/third_party/xxHash/xxhash.h	/^typedef struct XXH32_state_s XXH32_state_t;$/;"	t	typeref:struct:XXH32_state_s
+XXH32_state_t	src/third_party/xxHash/xxhash.h	432;"	d
+XXH32_update	src/third_party/xxHash/xxhash.h	/^XXH32_update(XXH32_state_t* state, const void* input, size_t len)$/;"	f
+XXH32_update	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH_errorcode XXH32_update (XXH32_state_t* statePtr, const void* input, size_t length);$/;"	p
+XXH32_update	src/third_party/xxHash/xxhash.h	369;"	d
+XXH32_update	src/third_party/xxHash/xxhash.h	469;"	d
+XXH3_128bits	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH128_hash_t XXH3_128bits(XXH_NOESCAPE const void* input, size_t len)$/;"	f
+XXH3_128bits	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH_PUREF XXH128_hash_t XXH3_128bits(XXH_NOESCAPE const void* data, size_t len);$/;"	p
+XXH3_128bits	src/third_party/xxHash/xxhash.h	400;"	d
+XXH3_128bits	src/third_party/xxHash/xxhash.h	502;"	d
+XXH3_128bits_digest	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH128_hash_t XXH3_128bits_digest (XXH_NOESCAPE const XXH3_state_t* state)$/;"	f
+XXH3_128bits_digest	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH_PUREF XXH128_hash_t XXH3_128bits_digest (XXH_NOESCAPE const XXH3_state_t* statePtr);$/;"	p
+XXH3_128bits_digest	src/third_party/xxHash/xxhash.h	408;"	d
+XXH3_128bits_digest	src/third_party/xxHash/xxhash.h	511;"	d
+XXH3_128bits_internal	src/third_party/xxHash/xxhash.h	/^XXH3_128bits_internal(const void* input, size_t len,$/;"	f
+XXH3_128bits_reset	src/third_party/xxHash/xxhash.h	/^XXH3_128bits_reset(XXH_NOESCAPE XXH3_state_t* statePtr)$/;"	f
+XXH3_128bits_reset	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH_errorcode XXH3_128bits_reset(XXH_NOESCAPE XXH3_state_t* statePtr);$/;"	p
+XXH3_128bits_reset	src/third_party/xxHash/xxhash.h	403;"	d
+XXH3_128bits_reset	src/third_party/xxHash/xxhash.h	506;"	d
+XXH3_128bits_reset_withSecret	src/third_party/xxHash/xxhash.h	/^XXH3_128bits_reset_withSecret(XXH_NOESCAPE XXH3_state_t* statePtr, XXH_NOESCAPE const void* secret, size_t secretSize)$/;"	f
+XXH3_128bits_reset_withSecret	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH_errorcode XXH3_128bits_reset_withSecret(XXH_NOESCAPE XXH3_state_t* statePtr, XXH_NOESCAPE const void* secret, size_t secretSize);$/;"	p
+XXH3_128bits_reset_withSecret	src/third_party/xxHash/xxhash.h	405;"	d
+XXH3_128bits_reset_withSecret	src/third_party/xxHash/xxhash.h	508;"	d
+XXH3_128bits_reset_withSecretandSeed	src/third_party/xxHash/xxhash.h	/^XXH3_128bits_reset_withSecretandSeed(XXH_NOESCAPE XXH3_state_t* statePtr, XXH_NOESCAPE const void* secret, size_t secretSize, XXH64_hash_t seed)$/;"	f
+XXH3_128bits_reset_withSecretandSeed	src/third_party/xxHash/xxhash.h	/^XXH3_128bits_reset_withSecretandSeed(XXH_NOESCAPE XXH3_state_t* statePtr,$/;"	p
+XXH3_128bits_reset_withSecretandSeed	src/third_party/xxHash/xxhash.h	406;"	d
+XXH3_128bits_reset_withSecretandSeed	src/third_party/xxHash/xxhash.h	509;"	d
+XXH3_128bits_reset_withSeed	src/third_party/xxHash/xxhash.h	/^XXH3_128bits_reset_withSeed(XXH_NOESCAPE XXH3_state_t* statePtr, XXH64_hash_t seed)$/;"	f
+XXH3_128bits_reset_withSeed	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH_errorcode XXH3_128bits_reset_withSeed(XXH_NOESCAPE XXH3_state_t* statePtr, XXH64_hash_t seed);$/;"	p
+XXH3_128bits_reset_withSeed	src/third_party/xxHash/xxhash.h	404;"	d
+XXH3_128bits_reset_withSeed	src/third_party/xxHash/xxhash.h	507;"	d
+XXH3_128bits_update	src/third_party/xxHash/xxhash.h	/^XXH3_128bits_update(XXH_NOESCAPE XXH3_state_t* state, XXH_NOESCAPE const void* input, size_t len)$/;"	f
+XXH3_128bits_update	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH_errorcode XXH3_128bits_update (XXH_NOESCAPE XXH3_state_t* statePtr, XXH_NOESCAPE const void* input, size_t length);$/;"	p
+XXH3_128bits_update	src/third_party/xxHash/xxhash.h	407;"	d
+XXH3_128bits_update	src/third_party/xxHash/xxhash.h	510;"	d
+XXH3_128bits_withSecret	src/third_party/xxHash/xxhash.h	/^XXH3_128bits_withSecret(XXH_NOESCAPE const void* input, size_t len, XXH_NOESCAPE const void* secret, size_t secretSize)$/;"	f
+XXH3_128bits_withSecret	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH_PUREF XXH128_hash_t XXH3_128bits_withSecret(XXH_NOESCAPE const void* data, size_t len, XXH_NOESCAPE const void* secret, size_t secretSize);$/;"	p
+XXH3_128bits_withSecret	src/third_party/xxHash/xxhash.h	402;"	d
+XXH3_128bits_withSecret	src/third_party/xxHash/xxhash.h	504;"	d
+XXH3_128bits_withSecretandSeed	src/third_party/xxHash/xxhash.h	/^XXH3_128bits_withSecretandSeed(XXH_NOESCAPE const void* input, size_t len, XXH_NOESCAPE const void* secret, size_t secretSize, XXH64_hash_t seed)$/;"	f
+XXH3_128bits_withSecretandSeed	src/third_party/xxHash/xxhash.h	/^XXH3_128bits_withSecretandSeed(XXH_NOESCAPE const void* input, size_t length,$/;"	p
+XXH3_128bits_withSecretandSeed	src/third_party/xxHash/xxhash.h	505;"	d
+XXH3_128bits_withSeed	src/third_party/xxHash/xxhash.h	/^XXH3_128bits_withSeed(XXH_NOESCAPE const void* input, size_t len, XXH64_hash_t seed)$/;"	f
+XXH3_128bits_withSeed	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH_PUREF XXH128_hash_t XXH3_128bits_withSeed(XXH_NOESCAPE const void* data, size_t len, XXH64_hash_t seed);$/;"	p
+XXH3_128bits_withSeed	src/third_party/xxHash/xxhash.h	401;"	d
+XXH3_128bits_withSeed	src/third_party/xxHash/xxhash.h	503;"	d
+XXH3_64bits	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH64_hash_t XXH3_64bits(XXH_NOESCAPE const void* input, size_t length)$/;"	f
+XXH3_64bits	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH_PUREF XXH64_hash_t XXH3_64bits(XXH_NOESCAPE const void* input, size_t length);$/;"	p
+XXH3_64bits	src/third_party/xxHash/xxhash.h	385;"	d
+XXH3_64bits	src/third_party/xxHash/xxhash.h	485;"	d
+XXH3_64bits_digest	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH64_hash_t XXH3_64bits_digest (XXH_NOESCAPE const XXH3_state_t* state)$/;"	f
+XXH3_64bits_digest	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH_PUREF XXH64_hash_t XXH3_64bits_digest (XXH_NOESCAPE const XXH3_state_t* statePtr);$/;"	p
+XXH3_64bits_digest	src/third_party/xxHash/xxhash.h	396;"	d
+XXH3_64bits_digest	src/third_party/xxHash/xxhash.h	497;"	d
+XXH3_64bits_internal	src/third_party/xxHash/xxhash.h	/^XXH3_64bits_internal(const void* XXH_RESTRICT input, size_t len,$/;"	f
+XXH3_64bits_reset	src/third_party/xxHash/xxhash.h	/^XXH3_64bits_reset(XXH_NOESCAPE XXH3_state_t* statePtr)$/;"	f
+XXH3_64bits_reset	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH_errorcode XXH3_64bits_reset(XXH_NOESCAPE XXH3_state_t* statePtr);$/;"	p
+XXH3_64bits_reset	src/third_party/xxHash/xxhash.h	392;"	d
+XXH3_64bits_reset	src/third_party/xxHash/xxhash.h	492;"	d
+XXH3_64bits_reset_withSecret	src/third_party/xxHash/xxhash.h	/^XXH3_64bits_reset_withSecret(XXH_NOESCAPE XXH3_state_t* statePtr, XXH_NOESCAPE const void* secret, size_t secretSize)$/;"	f
+XXH3_64bits_reset_withSecret	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH_errorcode XXH3_64bits_reset_withSecret(XXH_NOESCAPE XXH3_state_t* statePtr, XXH_NOESCAPE const void* secret, size_t secretSize);$/;"	p
+XXH3_64bits_reset_withSecret	src/third_party/xxHash/xxhash.h	394;"	d
+XXH3_64bits_reset_withSecret	src/third_party/xxHash/xxhash.h	494;"	d
+XXH3_64bits_reset_withSecretandSeed	src/third_party/xxHash/xxhash.h	/^XXH3_64bits_reset_withSecretandSeed(XXH_NOESCAPE XXH3_state_t* statePtr, XXH_NOESCAPE const void* secret, size_t secretSize, XXH64_hash_t seed64)$/;"	f
+XXH3_64bits_reset_withSecretandSeed	src/third_party/xxHash/xxhash.h	/^XXH3_64bits_reset_withSecretandSeed(XXH_NOESCAPE XXH3_state_t* statePtr,$/;"	p
+XXH3_64bits_reset_withSecretandSeed	src/third_party/xxHash/xxhash.h	495;"	d
+XXH3_64bits_reset_withSeed	src/third_party/xxHash/xxhash.h	/^XXH3_64bits_reset_withSeed(XXH_NOESCAPE XXH3_state_t* statePtr, XXH64_hash_t seed)$/;"	f
+XXH3_64bits_reset_withSeed	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH_errorcode XXH3_64bits_reset_withSeed(XXH_NOESCAPE XXH3_state_t* statePtr, XXH64_hash_t seed);$/;"	p
+XXH3_64bits_reset_withSeed	src/third_party/xxHash/xxhash.h	393;"	d
+XXH3_64bits_reset_withSeed	src/third_party/xxHash/xxhash.h	493;"	d
+XXH3_64bits_update	src/third_party/xxHash/xxhash.h	/^XXH3_64bits_update(XXH_NOESCAPE XXH3_state_t* state, XXH_NOESCAPE const void* input, size_t len)$/;"	f
+XXH3_64bits_update	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH_errorcode XXH3_64bits_update (XXH_NOESCAPE XXH3_state_t* statePtr, XXH_NOESCAPE const void* input, size_t length);$/;"	p
+XXH3_64bits_update	src/third_party/xxHash/xxhash.h	395;"	d
+XXH3_64bits_update	src/third_party/xxHash/xxhash.h	496;"	d
+XXH3_64bits_withSecret	src/third_party/xxHash/xxhash.h	/^XXH3_64bits_withSecret(XXH_NOESCAPE const void* input, size_t length, XXH_NOESCAPE const void* secret, size_t secretSize)$/;"	f
+XXH3_64bits_withSecret	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH_PUREF XXH64_hash_t XXH3_64bits_withSecret(XXH_NOESCAPE const void* data, size_t len, XXH_NOESCAPE const void* secret, size_t secretSize);$/;"	p
+XXH3_64bits_withSecret	src/third_party/xxHash/xxhash.h	386;"	d
+XXH3_64bits_withSecret	src/third_party/xxHash/xxhash.h	486;"	d
+XXH3_64bits_withSecretandSeed	src/third_party/xxHash/xxhash.h	/^XXH3_64bits_withSecretandSeed(XXH_NOESCAPE const void* data, size_t len,$/;"	p
+XXH3_64bits_withSecretandSeed	src/third_party/xxHash/xxhash.h	/^XXH3_64bits_withSecretandSeed(XXH_NOESCAPE const void* input, size_t length, XXH_NOESCAPE const void* secret, size_t secretSize, XXH64_hash_t seed)$/;"	f
+XXH3_64bits_withSecretandSeed	src/third_party/xxHash/xxhash.h	388;"	d
+XXH3_64bits_withSecretandSeed	src/third_party/xxHash/xxhash.h	488;"	d
+XXH3_64bits_withSeed	src/third_party/xxHash/xxhash.h	/^XXH3_64bits_withSeed(XXH_NOESCAPE const void* input, size_t length, XXH64_hash_t seed)$/;"	f
+XXH3_64bits_withSeed	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH_PUREF XXH64_hash_t XXH3_64bits_withSeed(XXH_NOESCAPE const void* input, size_t length, XXH64_hash_t seed);$/;"	p
+XXH3_64bits_withSeed	src/third_party/xxHash/xxhash.h	387;"	d
+XXH3_64bits_withSeed	src/third_party/xxHash/xxhash.h	487;"	d
+XXH3_ACCUMULATE_TEMPLATE	src/third_party/xxHash/xxhash.h	4927;"	d
+XXH3_INITSTATE	src/third_party/xxHash/xxhash.h	1807;"	d
+XXH3_INIT_ACC	src/third_party/xxHash/xxhash.h	6307;"	d
+XXH3_INLINE_SECRET	src/third_party/xxHash/xxhash.h	2252;"	d
+XXH3_INLINE_SECRET	src/third_party/xxHash/xxhash.h	2331;"	d
+XXH3_INLINE_SECRET	src/third_party/xxHash/xxhash.h	2333;"	d
+XXH3_INTERNALBUFFER_SIZE	src/third_party/xxHash/xxhash.h	1730;"	d
+XXH3_INTERNALBUFFER_STRIPES	src/third_party/xxHash/xxhash.h	6736;"	d
+XXH3_MIDSIZE_LASTOFFSET	src/third_party/xxHash/xxhash.h	4843;"	d
+XXH3_MIDSIZE_MAX	src/third_party/xxHash/xxhash.h	1940;"	d
+XXH3_MIDSIZE_STARTOFFSET	src/third_party/xxHash/xxhash.h	4842;"	d
+XXH3_NEON_LANES	src/third_party/xxHash/xxhash.h	4226;"	d
+XXH3_NEON_LANES	src/third_party/xxHash/xxhash.h	4228;"	d
+XXH3_SECRET_DEFAULT_SIZE	src/third_party/xxHash/xxhash.h	1741;"	d
+XXH3_SECRET_SIZE_MIN	src/third_party/xxHash/xxhash.h	1184;"	d
+XXH3_STREAM_USE_STACK	src/third_party/xxHash/xxhash.h	6693;"	d
+XXH3_WITH_SECRET_INLINE	src/third_party/xxHash/xxhash.h	2459;"	d
+XXH3_WITH_SECRET_INLINE	src/third_party/xxHash/xxhash.h	2461;"	d
+XXH3_accumulate	src/third_party/xxHash/xxhash.h	6160;"	d
+XXH3_accumulate	src/third_party/xxHash/xxhash.h	6167;"	d
+XXH3_accumulate	src/third_party/xxHash/xxhash.h	6174;"	d
+XXH3_accumulate	src/third_party/xxHash/xxhash.h	6181;"	d
+XXH3_accumulate	src/third_party/xxHash/xxhash.h	6188;"	d
+XXH3_accumulate	src/third_party/xxHash/xxhash.h	6194;"	d
+XXH3_accumulate	src/third_party/xxHash/xxhash.h	6200;"	d
+XXH3_accumulate	src/third_party/xxHash/xxhash.h	6206;"	d
+XXH3_accumulate	src/third_party/xxHash/xxhash.h	6212;"	d
+XXH3_accumulate	src/third_party/xxHash/xxhash.h	6219;"	d
+XXH3_accumulate_512	src/third_party/xxHash/xxhash.h	6159;"	d
+XXH3_accumulate_512	src/third_party/xxHash/xxhash.h	6166;"	d
+XXH3_accumulate_512	src/third_party/xxHash/xxhash.h	6173;"	d
+XXH3_accumulate_512	src/third_party/xxHash/xxhash.h	6180;"	d
+XXH3_accumulate_512	src/third_party/xxHash/xxhash.h	6187;"	d
+XXH3_accumulate_512	src/third_party/xxHash/xxhash.h	6193;"	d
+XXH3_accumulate_512	src/third_party/xxHash/xxhash.h	6199;"	d
+XXH3_accumulate_512	src/third_party/xxHash/xxhash.h	6205;"	d
+XXH3_accumulate_512	src/third_party/xxHash/xxhash.h	6211;"	d
+XXH3_accumulate_512	src/third_party/xxHash/xxhash.h	6218;"	d
+XXH3_accumulate_512_avx2	src/third_party/xxHash/xxhash.h	/^XXH3_accumulate_512_avx2( void* XXH_RESTRICT acc,$/;"	f
+XXH3_accumulate_512_avx512	src/third_party/xxHash/xxhash.h	/^XXH3_accumulate_512_avx512(void* XXH_RESTRICT acc,$/;"	f
+XXH3_accumulate_512_lasx	src/third_party/xxHash/xxhash.h	/^XXH3_accumulate_512_lasx( void* XXH_RESTRICT acc,$/;"	f
+XXH3_accumulate_512_lsx	src/third_party/xxHash/xxhash.h	/^XXH3_accumulate_512_lsx( void* XXH_RESTRICT acc,$/;"	f
+XXH3_accumulate_512_neon	src/third_party/xxHash/xxhash.h	/^XXH3_accumulate_512_neon( void* XXH_RESTRICT acc,$/;"	f
+XXH3_accumulate_512_rvv	src/third_party/xxHash/xxhash.h	/^XXH3_accumulate_512_rvv(  void* XXH_RESTRICT acc,$/;"	f
+XXH3_accumulate_512_scalar	src/third_party/xxHash/xxhash.h	/^XXH3_accumulate_512_scalar(void* XXH_RESTRICT acc,$/;"	f
+XXH3_accumulate_512_sse2	src/third_party/xxHash/xxhash.h	/^XXH3_accumulate_512_sse2( void* XXH_RESTRICT acc,$/;"	f
+XXH3_accumulate_512_sve	src/third_party/xxHash/xxhash.h	/^XXH3_accumulate_512_sve( void* XXH_RESTRICT acc,$/;"	f
+XXH3_accumulate_512_vsx	src/third_party/xxHash/xxhash.h	/^XXH3_accumulate_512_vsx(  void* XXH_RESTRICT acc,$/;"	f
+XXH3_accumulate_sve	src/third_party/xxHash/xxhash.h	/^XXH3_accumulate_sve(xxh_u64* XXH_RESTRICT acc,$/;"	f
+XXH3_avalanche	src/third_party/xxHash/xxhash.h	/^static XXH64_hash_t XXH3_avalanche(xxh_u64 h64)$/;"	f
+XXH3_combine16	src/third_party/xxHash/xxhash.h	/^XXH_FORCE_INLINE void XXH3_combine16(void* dst, XXH128_hash_t h128)$/;"	f
+XXH3_consumeStripes	src/third_party/xxHash/xxhash.h	/^XXH3_consumeStripes(xxh_u64* XXH_RESTRICT acc,$/;"	f
+XXH3_copyState	src/third_party/xxHash/xxhash.h	/^XXH3_copyState(XXH_NOESCAPE XXH3_state_t* dst_state, XXH_NOESCAPE const XXH3_state_t* src_state)$/;"	f
+XXH3_copyState	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API void XXH3_copyState(XXH_NOESCAPE XXH3_state_t* dst_state, XXH_NOESCAPE const XXH3_state_t* src_state);$/;"	p
+XXH3_copyState	src/third_party/xxHash/xxhash.h	391;"	d
+XXH3_copyState	src/third_party/xxHash/xxhash.h	491;"	d
+XXH3_createState	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH3_state_t* XXH3_createState(void)$/;"	f
+XXH3_createState	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH_MALLOCF XXH3_state_t* XXH3_createState(void);$/;"	p
+XXH3_createState	src/third_party/xxHash/xxhash.h	389;"	d
+XXH3_createState	src/third_party/xxHash/xxhash.h	489;"	d
+XXH3_digest_long	src/third_party/xxHash/xxhash.h	/^XXH3_digest_long (XXH64_hash_t* acc,$/;"	f
+XXH3_f_accumulate	src/third_party/xxHash/xxhash.h	/^typedef void (*XXH3_f_accumulate)(xxh_u64* XXH_RESTRICT, const xxh_u8* XXH_RESTRICT, const xxh_u8* XXH_RESTRICT, size_t);$/;"	t
+XXH3_f_initCustomSecret	src/third_party/xxHash/xxhash.h	/^typedef void (*XXH3_f_initCustomSecret)(void* XXH_RESTRICT, xxh_u64);$/;"	t
+XXH3_f_scrambleAcc	src/third_party/xxHash/xxhash.h	/^typedef void (*XXH3_f_scrambleAcc)(void* XXH_RESTRICT, const void*);$/;"	t
+XXH3_finalizeLong_128b	src/third_party/xxHash/xxhash.h	/^XXH3_finalizeLong_128b(const xxh_u64* XXH_RESTRICT acc, const xxh_u8* XXH_RESTRICT secret, size_t secretSize, xxh_u64 len)$/;"	f
+XXH3_finalizeLong_64b	src/third_party/xxHash/xxhash.h	/^XXH3_finalizeLong_64b(const xxh_u64* XXH_RESTRICT acc, const xxh_u8* XXH_RESTRICT secret, xxh_u64 len)$/;"	f
+XXH3_freeState	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH_errorcode XXH3_freeState(XXH3_state_t* statePtr)$/;"	f
+XXH3_freeState	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH_errorcode XXH3_freeState(XXH3_state_t* statePtr);$/;"	p
+XXH3_freeState	src/third_party/xxHash/xxhash.h	390;"	d
+XXH3_freeState	src/third_party/xxHash/xxhash.h	490;"	d
+XXH3_generateSecret	src/third_party/xxHash/xxhash.h	/^XXH3_generateSecret(XXH_NOESCAPE void* secretBuffer, size_t secretSize, XXH_NOESCAPE const void* customSeed, size_t customSeedSize)$/;"	f
+XXH3_generateSecret	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH_errorcode XXH3_generateSecret(XXH_NOESCAPE void* secretBuffer, size_t secretSize, XXH_NOESCAPE const void* customSeed, size_t customSeedSize);$/;"	p
+XXH3_generateSecret	src/third_party/xxHash/xxhash.h	397;"	d
+XXH3_generateSecret	src/third_party/xxHash/xxhash.h	498;"	d
+XXH3_generateSecret_fromSeed	src/third_party/xxHash/xxhash.h	/^XXH3_generateSecret_fromSeed(XXH_NOESCAPE void* secretBuffer, XXH64_hash_t seed)$/;"	f
+XXH3_generateSecret_fromSeed	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API void XXH3_generateSecret_fromSeed(XXH_NOESCAPE void* secretBuffer, XXH64_hash_t seed);$/;"	p
+XXH3_generateSecret_fromSeed	src/third_party/xxHash/xxhash.h	499;"	d
+XXH3_hashLong128_f	src/third_party/xxHash/xxhash.h	/^typedef XXH128_hash_t (*XXH3_hashLong128_f)(const void* XXH_RESTRICT, size_t,$/;"	t
+XXH3_hashLong64_f	src/third_party/xxHash/xxhash.h	/^typedef XXH64_hash_t (*XXH3_hashLong64_f)(const void* XXH_RESTRICT, size_t,$/;"	t
+XXH3_hashLong_128b_default	src/third_party/xxHash/xxhash.h	/^XXH3_hashLong_128b_default(const void* XXH_RESTRICT input, size_t len,$/;"	f
+XXH3_hashLong_128b_internal	src/third_party/xxHash/xxhash.h	/^XXH3_hashLong_128b_internal(const void* XXH_RESTRICT input, size_t len,$/;"	f
+XXH3_hashLong_128b_withSecret	src/third_party/xxHash/xxhash.h	/^XXH3_hashLong_128b_withSecret(const void* XXH_RESTRICT input, size_t len,$/;"	f
+XXH3_hashLong_128b_withSeed	src/third_party/xxHash/xxhash.h	/^XXH3_hashLong_128b_withSeed(const void* input, size_t len,$/;"	f
+XXH3_hashLong_128b_withSeed_internal	src/third_party/xxHash/xxhash.h	/^XXH3_hashLong_128b_withSeed_internal(const void* XXH_RESTRICT input, size_t len,$/;"	f
+XXH3_hashLong_64b_default	src/third_party/xxHash/xxhash.h	/^XXH3_hashLong_64b_default(const void* XXH_RESTRICT input, size_t len,$/;"	f
+XXH3_hashLong_64b_internal	src/third_party/xxHash/xxhash.h	/^XXH3_hashLong_64b_internal(const void* XXH_RESTRICT input, size_t len,$/;"	f
+XXH3_hashLong_64b_withSecret	src/third_party/xxHash/xxhash.h	/^XXH3_hashLong_64b_withSecret(const void* XXH_RESTRICT input, size_t len,$/;"	f
+XXH3_hashLong_64b_withSeed	src/third_party/xxHash/xxhash.h	/^XXH3_hashLong_64b_withSeed(const void* XXH_RESTRICT input, size_t len,$/;"	f
+XXH3_hashLong_64b_withSeed_internal	src/third_party/xxHash/xxhash.h	/^XXH3_hashLong_64b_withSeed_internal(const void* input, size_t len,$/;"	f
+XXH3_hashLong_internal_loop	src/third_party/xxHash/xxhash.h	/^XXH3_hashLong_internal_loop(xxh_u64* XXH_RESTRICT acc,$/;"	f
+XXH3_initCustomSecret	src/third_party/xxHash/xxhash.h	6162;"	d
+XXH3_initCustomSecret	src/third_party/xxHash/xxhash.h	6169;"	d
+XXH3_initCustomSecret	src/third_party/xxHash/xxhash.h	6176;"	d
+XXH3_initCustomSecret	src/third_party/xxHash/xxhash.h	6183;"	d
+XXH3_initCustomSecret	src/third_party/xxHash/xxhash.h	6190;"	d
+XXH3_initCustomSecret	src/third_party/xxHash/xxhash.h	6196;"	d
+XXH3_initCustomSecret	src/third_party/xxHash/xxhash.h	6202;"	d
+XXH3_initCustomSecret	src/third_party/xxHash/xxhash.h	6208;"	d
+XXH3_initCustomSecret	src/third_party/xxHash/xxhash.h	6214;"	d
+XXH3_initCustomSecret	src/third_party/xxHash/xxhash.h	6221;"	d
+XXH3_initCustomSecret	src/third_party/xxHash/xxhash.h	6226;"	d
+XXH3_initCustomSecret	src/third_party/xxHash/xxhash.h	6227;"	d
+XXH3_initCustomSecret_avx2	src/third_party/xxHash/xxhash.h	/^XXH_FORCE_INLINE XXH_TARGET_AVX2 void XXH3_initCustomSecret_avx2(void* XXH_RESTRICT customSecret, xxh_u64 seed64)$/;"	f
+XXH3_initCustomSecret_avx512	src/third_party/xxHash/xxhash.h	/^XXH3_initCustomSecret_avx512(void* XXH_RESTRICT customSecret, xxh_u64 seed64)$/;"	f
+XXH3_initCustomSecret_rvv	src/third_party/xxHash/xxhash.h	/^XXH3_initCustomSecret_rvv(void* XXH_RESTRICT customSecret, xxh_u64 seed64)$/;"	f
+XXH3_initCustomSecret_scalar	src/third_party/xxHash/xxhash.h	/^XXH3_initCustomSecret_scalar(void* XXH_RESTRICT customSecret, xxh_u64 seed64)$/;"	f
+XXH3_initCustomSecret_sse2	src/third_party/xxHash/xxhash.h	/^XXH_FORCE_INLINE XXH_TARGET_SSE2 void XXH3_initCustomSecret_sse2(void* XXH_RESTRICT customSecret, xxh_u64 seed64)$/;"	f
+XXH3_kSecret	src/third_party/xxHash/xxhash.h	/^XXH_ALIGN(64) static const xxh_u8 XXH3_kSecret[XXH_SECRET_DEFAULT_SIZE] = {$/;"	v
+XXH3_len_0to16_128b	src/third_party/xxHash/xxhash.h	/^XXH3_len_0to16_128b(const xxh_u8* input, size_t len, const xxh_u8* secret, XXH64_hash_t seed)$/;"	f
+XXH3_len_0to16_64b	src/third_party/xxHash/xxhash.h	/^XXH3_len_0to16_64b(const xxh_u8* input, size_t len, const xxh_u8* secret, XXH64_hash_t seed)$/;"	f
+XXH3_len_129to240_128b	src/third_party/xxHash/xxhash.h	/^XXH3_len_129to240_128b(const xxh_u8* XXH_RESTRICT input, size_t len,$/;"	f
+XXH3_len_129to240_64b	src/third_party/xxHash/xxhash.h	/^XXH3_len_129to240_64b(const xxh_u8* XXH_RESTRICT input, size_t len,$/;"	f
+XXH3_len_17to128_128b	src/third_party/xxHash/xxhash.h	/^XXH3_len_17to128_128b(const xxh_u8* XXH_RESTRICT input, size_t len,$/;"	f
+XXH3_len_17to128_64b	src/third_party/xxHash/xxhash.h	/^XXH3_len_17to128_64b(const xxh_u8* XXH_RESTRICT input, size_t len,$/;"	f
+XXH3_len_1to3_128b	src/third_party/xxHash/xxhash.h	/^XXH3_len_1to3_128b(const xxh_u8* input, size_t len, const xxh_u8* secret, XXH64_hash_t seed)$/;"	f
+XXH3_len_1to3_64b	src/third_party/xxHash/xxhash.h	/^XXH3_len_1to3_64b(const xxh_u8* input, size_t len, const xxh_u8* secret, XXH64_hash_t seed)$/;"	f
+XXH3_len_4to8_128b	src/third_party/xxHash/xxhash.h	/^XXH3_len_4to8_128b(const xxh_u8* input, size_t len, const xxh_u8* secret, XXH64_hash_t seed)$/;"	f
+XXH3_len_4to8_64b	src/third_party/xxHash/xxhash.h	/^XXH3_len_4to8_64b(const xxh_u8* input, size_t len, const xxh_u8* secret, XXH64_hash_t seed)$/;"	f
+XXH3_len_9to16_128b	src/third_party/xxHash/xxhash.h	/^XXH3_len_9to16_128b(const xxh_u8* input, size_t len, const xxh_u8* secret, XXH64_hash_t seed)$/;"	f
+XXH3_len_9to16_64b	src/third_party/xxHash/xxhash.h	/^XXH3_len_9to16_64b(const xxh_u8* input, size_t len, const xxh_u8* secret, XXH64_hash_t seed)$/;"	f
+XXH3_mergeAccs	src/third_party/xxHash/xxhash.h	/^XXH3_mergeAccs(const xxh_u64* XXH_RESTRICT acc, const xxh_u8* XXH_RESTRICT secret, xxh_u64 start)$/;"	f
+XXH3_mix16B	src/third_party/xxHash/xxhash.h	/^XXH_FORCE_INLINE xxh_u64 XXH3_mix16B(const xxh_u8* XXH_RESTRICT input,$/;"	f
+XXH3_mix2Accs	src/third_party/xxHash/xxhash.h	/^XXH3_mix2Accs(const xxh_u64* XXH_RESTRICT acc, const xxh_u8* XXH_RESTRICT secret)$/;"	f
+XXH3_mul128_fold64	src/third_party/xxHash/xxhash.h	/^XXH3_mul128_fold64(xxh_u64 lhs, xxh_u64 rhs)$/;"	f
+XXH3_reset_internal	src/third_party/xxHash/xxhash.h	/^XXH3_reset_internal(XXH3_state_t* statePtr,$/;"	f
+XXH3_rrmxmx	src/third_party/xxHash/xxhash.h	/^static XXH64_hash_t XXH3_rrmxmx(xxh_u64 h64, xxh_u64 len)$/;"	f
+XXH3_scalarRound	src/third_party/xxHash/xxhash.h	/^XXH3_scalarRound(void* XXH_RESTRICT acc, void const* XXH_RESTRICT input,$/;"	p
+XXH3_scalarRound	src/third_party/xxHash/xxhash.h	/^XXH3_scalarRound(void* XXH_RESTRICT acc,$/;"	f
+XXH3_scalarScrambleRound	src/third_party/xxHash/xxhash.h	/^XXH3_scalarScrambleRound(void* XXH_RESTRICT acc,$/;"	f
+XXH3_scalarScrambleRound	src/third_party/xxHash/xxhash.h	/^XXH3_scalarScrambleRound(void* XXH_RESTRICT acc,$/;"	p
+XXH3_scrambleAcc	src/third_party/xxHash/xxhash.h	6161;"	d
+XXH3_scrambleAcc	src/third_party/xxHash/xxhash.h	6168;"	d
+XXH3_scrambleAcc	src/third_party/xxHash/xxhash.h	6175;"	d
+XXH3_scrambleAcc	src/third_party/xxHash/xxhash.h	6182;"	d
+XXH3_scrambleAcc	src/third_party/xxHash/xxhash.h	6189;"	d
+XXH3_scrambleAcc	src/third_party/xxHash/xxhash.h	6195;"	d
+XXH3_scrambleAcc	src/third_party/xxHash/xxhash.h	6201;"	d
+XXH3_scrambleAcc	src/third_party/xxHash/xxhash.h	6207;"	d
+XXH3_scrambleAcc	src/third_party/xxHash/xxhash.h	6213;"	d
+XXH3_scrambleAcc	src/third_party/xxHash/xxhash.h	6220;"	d
+XXH3_scrambleAcc_avx2	src/third_party/xxHash/xxhash.h	/^XXH3_scrambleAcc_avx2(void* XXH_RESTRICT acc, const void* XXH_RESTRICT secret)$/;"	f
+XXH3_scrambleAcc_avx512	src/third_party/xxHash/xxhash.h	/^XXH3_scrambleAcc_avx512(void* XXH_RESTRICT acc, const void* XXH_RESTRICT secret)$/;"	f
+XXH3_scrambleAcc_lasx	src/third_party/xxHash/xxhash.h	/^XXH3_scrambleAcc_lasx(void* XXH_RESTRICT acc, const void* XXH_RESTRICT secret)$/;"	f
+XXH3_scrambleAcc_lsx	src/third_party/xxHash/xxhash.h	/^XXH3_scrambleAcc_lsx(void* XXH_RESTRICT acc, const void* XXH_RESTRICT secret)$/;"	f
+XXH3_scrambleAcc_neon	src/third_party/xxHash/xxhash.h	/^XXH3_scrambleAcc_neon(void* XXH_RESTRICT acc, const void* XXH_RESTRICT secret)$/;"	f
+XXH3_scrambleAcc_rvv	src/third_party/xxHash/xxhash.h	/^XXH3_scrambleAcc_rvv(void* XXH_RESTRICT acc, const void* XXH_RESTRICT secret)$/;"	f
+XXH3_scrambleAcc_scalar	src/third_party/xxHash/xxhash.h	/^XXH3_scrambleAcc_scalar(void* XXH_RESTRICT acc, const void* XXH_RESTRICT secret)$/;"	f
+XXH3_scrambleAcc_sse2	src/third_party/xxHash/xxhash.h	/^XXH3_scrambleAcc_sse2(void* XXH_RESTRICT acc, const void* XXH_RESTRICT secret)$/;"	f
+XXH3_scrambleAcc_vsx	src/third_party/xxHash/xxhash.h	/^XXH3_scrambleAcc_vsx(void* XXH_RESTRICT acc, const void* XXH_RESTRICT secret)$/;"	f
+XXH3_state_s	src/third_party/xxHash/xxhash.h	/^struct XXH3_state_s {$/;"	s
+XXH3_state_s	src/third_party/xxHash/xxhash.h	435;"	d
+XXH3_state_t	src/third_party/xxHash/xxhash.h	/^typedef struct XXH3_state_s XXH3_state_t;$/;"	t	typeref:struct:XXH3_state_s
+XXH3_state_t	src/third_party/xxHash/xxhash.h	436;"	d
+XXH3_update	src/third_party/xxHash/xxhash.h	/^XXH3_update(XXH3_state_t* XXH_RESTRICT const state,$/;"	f
+XXH3_update_regular	src/third_party/xxHash/xxhash.h	/^XXH3_update_regular(XXH_NOESCAPE XXH3_state_t* state, XXH_NOESCAPE const void* input, size_t len)$/;"	f
+XXH64	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH64_hash_t XXH64 (XXH_NOESCAPE const void* input, size_t len, XXH64_hash_t seed)$/;"	f
+XXH64	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH_PUREF XXH64_hash_t XXH64(XXH_NOESCAPE const void* input, size_t length, XXH64_hash_t seed);$/;"	p
+XXH64	src/third_party/xxHash/xxhash.h	375;"	d
+XXH64	src/third_party/xxHash/xxhash.h	475;"	d
+XXH64_avalanche	src/third_party/xxHash/xxhash.h	/^static xxh_u64 XXH64_avalanche(xxh_u64 hash)$/;"	f
+XXH64_canonicalFromHash	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API void XXH64_canonicalFromHash(XXH_NOESCAPE XXH64_canonical_t* dst, XXH64_hash_t hash)$/;"	f
+XXH64_canonicalFromHash	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API void XXH64_canonicalFromHash(XXH_NOESCAPE XXH64_canonical_t* dst, XXH64_hash_t hash);$/;"	p
+XXH64_canonicalFromHash	src/third_party/xxHash/xxhash.h	382;"	d
+XXH64_canonicalFromHash	src/third_party/xxHash/xxhash.h	482;"	d
+XXH64_canonical_t	src/third_party/xxHash/xxhash.h	/^typedef struct { unsigned char digest[sizeof(XXH64_hash_t)]; } XXH64_canonical_t;$/;"	t	typeref:struct:__anon39
+XXH64_canonical_t	src/third_party/xxHash/xxhash.h	429;"	d
+XXH64_consumeLong	src/third_party/xxHash/xxhash.h	/^XXH64_consumeLong($/;"	f
+XXH64_copyState	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API void XXH64_copyState(XXH_NOESCAPE XXH64_state_t* dstState, const XXH64_state_t* srcState)$/;"	f
+XXH64_copyState	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API void XXH64_copyState(XXH_NOESCAPE XXH64_state_t* dst_state, const XXH64_state_t* src_state);$/;"	p
+XXH64_copyState	src/third_party/xxHash/xxhash.h	381;"	d
+XXH64_copyState	src/third_party/xxHash/xxhash.h	481;"	d
+XXH64_createState	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH64_state_t* XXH64_createState(void)$/;"	f
+XXH64_createState	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH_MALLOCF XXH64_state_t* XXH64_createState(void);$/;"	p
+XXH64_createState	src/third_party/xxHash/xxhash.h	376;"	d
+XXH64_createState	src/third_party/xxHash/xxhash.h	476;"	d
+XXH64_digest	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH64_hash_t XXH64_digest(XXH_NOESCAPE const XXH64_state_t* state)$/;"	f
+XXH64_digest	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH_PUREF XXH64_hash_t XXH64_digest (XXH_NOESCAPE const XXH64_state_t* statePtr);$/;"	p
+XXH64_digest	src/third_party/xxHash/xxhash.h	380;"	d
+XXH64_digest	src/third_party/xxHash/xxhash.h	480;"	d
+XXH64_endian_align	src/third_party/xxHash/xxhash.h	/^XXH64_endian_align(const xxh_u8* input, size_t len, xxh_u64 seed, XXH_alignment align)$/;"	f
+XXH64_finalize	src/third_party/xxHash/xxhash.h	/^XXH64_finalize(xxh_u64 hash, const xxh_u8* ptr, size_t len, XXH_alignment align)$/;"	f
+XXH64_freeState	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH_errorcode  XXH64_freeState(XXH64_state_t* statePtr);$/;"	p
+XXH64_freeState	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH_errorcode XXH64_freeState(XXH64_state_t* statePtr)$/;"	f
+XXH64_freeState	src/third_party/xxHash/xxhash.h	377;"	d
+XXH64_freeState	src/third_party/xxHash/xxhash.h	477;"	d
+XXH64_hashFromCanonical	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH64_hash_t XXH64_hashFromCanonical(XXH_NOESCAPE const XXH64_canonical_t* src)$/;"	f
+XXH64_hashFromCanonical	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH_PUREF XXH64_hash_t XXH64_hashFromCanonical(XXH_NOESCAPE const XXH64_canonical_t* src);$/;"	p
+XXH64_hashFromCanonical	src/third_party/xxHash/xxhash.h	383;"	d
+XXH64_hashFromCanonical	src/third_party/xxHash/xxhash.h	483;"	d
+XXH64_hash_t	src/third_party/xxHash/xxhash.h	/^     typedef unsigned long XXH64_hash_t;$/;"	t
+XXH64_hash_t	src/third_party/xxHash/xxhash.h	/^     typedef unsigned long long XXH64_hash_t;$/;"	t
+XXH64_hash_t	src/third_party/xxHash/xxhash.h	/^   typedef uint64_t XXH64_hash_t;$/;"	t
+XXH64_hash_t	src/third_party/xxHash/xxhash.h	/^typedef uint64_t XXH64_hash_t;$/;"	t
+XXH64_initAccs	src/third_party/xxHash/xxhash.h	/^XXH64_initAccs(xxh_u64 *acc, xxh_u64 seed)$/;"	f
+XXH64_mergeAccs	src/third_party/xxHash/xxhash.h	/^XXH64_mergeAccs(const xxh_u64 *acc)$/;"	f
+XXH64_mergeRound	src/third_party/xxHash/xxhash.h	/^static xxh_u64 XXH64_mergeRound(xxh_u64 acc, xxh_u64 val)$/;"	f
+XXH64_reset	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH_errorcode XXH64_reset  (XXH_NOESCAPE XXH64_state_t* statePtr, XXH64_hash_t seed);$/;"	p
+XXH64_reset	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH_errorcode XXH64_reset(XXH_NOESCAPE XXH64_state_t* statePtr, XXH64_hash_t seed)$/;"	f
+XXH64_reset	src/third_party/xxHash/xxhash.h	378;"	d
+XXH64_reset	src/third_party/xxHash/xxhash.h	478;"	d
+XXH64_round	src/third_party/xxHash/xxhash.h	/^static xxh_u64 XXH64_round(xxh_u64 acc, xxh_u64 input)$/;"	f
+XXH64_state_s	src/third_party/xxHash/xxhash.h	/^struct XXH64_state_s {$/;"	s
+XXH64_state_s	src/third_party/xxHash/xxhash.h	433;"	d
+XXH64_state_t	src/third_party/xxHash/xxhash.h	/^typedef struct XXH64_state_s XXH64_state_t;   \/* incomplete type *\/$/;"	t	typeref:struct:XXH64_state_s
+XXH64_state_t	src/third_party/xxHash/xxhash.h	434;"	d
+XXH64_update	src/third_party/xxHash/xxhash.h	/^XXH64_update (XXH_NOESCAPE XXH64_state_t* state, XXH_NOESCAPE const void* input, size_t len)$/;"	f
+XXH64_update	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH_errorcode XXH64_update (XXH_NOESCAPE XXH64_state_t* statePtr, XXH_NOESCAPE const void* input, size_t length);$/;"	p
+XXH64_update	src/third_party/xxHash/xxhash.h	379;"	d
+XXH64_update	src/third_party/xxHash/xxhash.h	479;"	d
+XXHASH_H_5627135585666179	src/third_party/xxHash/xxhash.h	439;"	d
+XXHASH_H_5627135585666179	src/third_party/xxHash/xxhash.h	447;"	d
+XXHASH_H_STATIC_13879238742	src/third_party/xxHash/xxhash.h	1638;"	d
+XXHASH_H_STATIC_13879238742	src/third_party/xxHash/xxhash.h	440;"	d
+XXH_ACC_ALIGN	src/third_party/xxHash/xxhash.h	3985;"	d
+XXH_ACC_ALIGN	src/third_party/xxHash/xxhash.h	4042;"	d
+XXH_ACC_ALIGN	src/third_party/xxHash/xxhash.h	4044;"	d
+XXH_ACC_ALIGN	src/third_party/xxHash/xxhash.h	4046;"	d
+XXH_ACC_ALIGN	src/third_party/xxHash/xxhash.h	4048;"	d
+XXH_ACC_ALIGN	src/third_party/xxHash/xxhash.h	4050;"	d
+XXH_ACC_ALIGN	src/third_party/xxHash/xxhash.h	4052;"	d
+XXH_ACC_ALIGN	src/third_party/xxHash/xxhash.h	4054;"	d
+XXH_ACC_ALIGN	src/third_party/xxHash/xxhash.h	4056;"	d
+XXH_ACC_ALIGN	src/third_party/xxHash/xxhash.h	4058;"	d
+XXH_ACC_ALIGN	src/third_party/xxHash/xxhash.h	4060;"	d
+XXH_ACC_ALIGN	src/third_party/xxHash/xxhash.h	4062;"	d
+XXH_ACC_NB	src/third_party/xxHash/xxhash.h	4898;"	d
+XXH_ALIASING	src/third_party/xxHash/xxhash.h	/^typedef uint64x2_t xxh_aliasing_uint64x2_t XXH_ALIASING;$/;"	t
+XXH_ALIASING	src/third_party/xxHash/xxhash.h	/^typedef xxh_u64x2 xxh_aliasing_u64x2 XXH_ALIASING;$/;"	t
+XXH_ALIASING	src/third_party/xxHash/xxhash.h	4078;"	d
+XXH_ALIASING	src/third_party/xxHash/xxhash.h	4080;"	d
+XXH_ALIGN	src/third_party/xxHash/xxhash.h	1702;"	d
+XXH_ALIGN	src/third_party/xxHash/xxhash.h	1704;"	d
+XXH_ALIGN	src/third_party/xxHash/xxhash.h	1706;"	d
+XXH_ALIGN	src/third_party/xxHash/xxhash.h	1708;"	d
+XXH_ALIGN	src/third_party/xxHash/xxhash.h	1710;"	d
+XXH_ALIGN_MEMBER	src/third_party/xxHash/xxhash.h	1717;"	d
+XXH_ALIGN_MEMBER	src/third_party/xxHash/xxhash.h	1719;"	d
+XXH_ALIGN_MEMBER	src/third_party/xxHash/xxhash.h	1794;"	d
+XXH_ASSERT	src/third_party/xxHash/xxhash.h	2503;"	d
+XXH_ASSERT	src/third_party/xxHash/xxhash.h	2506;"	d
+XXH_ASSERT	src/third_party/xxHash/xxhash.h	2508;"	d
+XXH_ASSUME	src/third_party/xxHash/xxhash.h	2781;"	d
+XXH_ASSUME	src/third_party/xxHash/xxhash.h	2783;"	d
+XXH_AVX2	src/third_party/xxHash/xxhash.h	1114;"	d
+XXH_AVX512	src/third_party/xxHash/xxhash.h	1115;"	d
+XXH_CAT	src/third_party/xxHash/xxhash.h	326;"	d
+XXH_COMPILER_GUARD	src/third_party/xxHash/xxhash.h	2541;"	d
+XXH_COMPILER_GUARD	src/third_party/xxHash/xxhash.h	2543;"	d
+XXH_COMPILER_GUARD_CLANG_NEON	src/third_party/xxHash/xxhash.h	2549;"	d
+XXH_COMPILER_GUARD_CLANG_NEON	src/third_party/xxHash/xxhash.h	2551;"	d
+XXH_CONCAT	src/third_party/xxHash/xxhash.h	5843;"	d
+XXH_CONCAT2	src/third_party/xxHash/xxhash.h	5842;"	d
+XXH_CONSTF	src/third_party/xxHash/xxhash.h	537;"	d
+XXH_CONSTF	src/third_party/xxHash/xxhash.h	541;"	d
+XXH_CPU_LITTLE_ENDIAN	src/third_party/xxHash/xxhash.h	2703;"	d
+XXH_CPU_LITTLE_ENDIAN	src/third_party/xxHash/xxhash.h	2706;"	d
+XXH_CPU_LITTLE_ENDIAN	src/third_party/xxHash/xxhash.h	2723;"	d
+XXH_DEBUGLEVEL	src/third_party/xxHash/xxhash.h	2495;"	d
+XXH_DEBUGLEVEL	src/third_party/xxHash/xxhash.h	2497;"	d
+XXH_ERROR	src/third_party/xxHash/xxhash.h	/^    XXH_ERROR   \/*!< Error *\/$/;"	e	enum:__anon37
+XXH_ERROR	src/third_party/xxHash/xxhash.h	426;"	d
+XXH_FALLTHROUGH	src/third_party/xxHash/xxhash.h	820;"	d
+XXH_FALLTHROUGH	src/third_party/xxHash/xxhash.h	822;"	d
+XXH_FALLTHROUGH	src/third_party/xxHash/xxhash.h	824;"	d
+XXH_FORCE_ALIGN_CHECK	src/third_party/xxHash/xxhash.h	2213;"	d
+XXH_FORCE_ALIGN_CHECK	src/third_party/xxHash/xxhash.h	2314;"	d
+XXH_FORCE_ALIGN_CHECK	src/third_party/xxHash/xxhash.h	2316;"	d
+XXH_FORCE_INLINE	src/third_party/xxHash/xxhash.h	2431;"	d
+XXH_FORCE_INLINE	src/third_party/xxHash/xxhash.h	2433;"	d
+XXH_FORCE_INLINE	src/third_party/xxHash/xxhash.h	2438;"	d
+XXH_FORCE_INLINE	src/third_party/xxHash/xxhash.h	2441;"	d
+XXH_FORCE_INLINE	src/third_party/xxHash/xxhash.h	2445;"	d
+XXH_FORCE_INLINE	src/third_party/xxHash/xxhash.h	2448;"	d
+XXH_FORCE_MEMORY_ACCESS	src/third_party/xxHash/xxhash.h	2155;"	d
+XXH_FORCE_MEMORY_ACCESS	src/third_party/xxHash/xxhash.h	2296;"	d
+XXH_GCC_VERSION	src/third_party/xxHash/xxhash.h	2733;"	d
+XXH_HAS_ATTRIBUTE	src/third_party/xxHash/xxhash.h	789;"	d
+XXH_HAS_ATTRIBUTE	src/third_party/xxHash/xxhash.h	791;"	d
+XXH_HAS_BUILTIN	src/third_party/xxHash/xxhash.h	2736;"	d
+XXH_HAS_BUILTIN	src/third_party/xxHash/xxhash.h	2738;"	d
+XXH_HAS_CPP_ATTRIBUTE	src/third_party/xxHash/xxhash.h	806;"	d
+XXH_HAS_CPP_ATTRIBUTE	src/third_party/xxHash/xxhash.h	808;"	d
+XXH_HAS_C_ATTRIBUTE	src/third_party/xxHash/xxhash.h	798;"	d
+XXH_HAS_C_ATTRIBUTE	src/third_party/xxHash/xxhash.h	800;"	d
+XXH_HAS_INCLUDE	src/third_party/xxHash/xxhash.h	3852;"	d
+XXH_HAS_INCLUDE	src/third_party/xxHash/xxhash.h	3854;"	d
+XXH_IMPLEMENTATION	src/third_party/xxHash/xxhash.c	40;"	d	file:
+XXH_IMPLEMENTATION	src/third_party/xxHash/xxhash.h	2050;"	d
+XXH_IMPLEMENTATION	src/third_party/xxHash/xxhash.h	281;"	d
+XXH_IMPLEM_13a8737387	src/third_party/xxHash/xxhash.h	2085;"	d
+XXH_INLINE_ALL	src/third_party/xxHash/xxhash.h	302;"	d
+XXH_INLINE_ALL	src/third_party/xxHash/xxhash.h	303;"	d
+XXH_INLINE_ALL_31684351384	src/third_party/xxHash/xxhash.h	333;"	d
+XXH_IPREF	src/third_party/xxHash/xxhash.h	328;"	d
+XXH_LASX	src/third_party/xxHash/xxhash.h	1120;"	d
+XXH_LSX	src/third_party/xxHash/xxhash.h	1119;"	d
+XXH_MALLOCF	src/third_party/xxHash/xxhash.h	539;"	d
+XXH_MALLOCF	src/third_party/xxHash/xxhash.h	543;"	d
+XXH_MIN	src/third_party/xxHash/xxhash.h	7406;"	d
+XXH_NAME2	src/third_party/xxHash/xxhash.h	327;"	d
+XXH_NAMESPACE	src/third_party/xxHash/xxhash.h	322;"	d
+XXH_NAMESPACE	src/third_party/xxHash/xxhash.h	323;"	d
+XXH_NAMESPACE	src/third_party/xxHash/xxhash.h	414;"	d
+XXH_NAMESPACE	src/third_party/xxHash/xxhash.h	417;"	d
+XXH_NEON	src/third_party/xxHash/xxhash.h	1116;"	d
+XXH_NOESCAPE	src/third_party/xxHash/xxhash.h	835;"	d
+XXH_NOESCAPE	src/third_party/xxHash/xxhash.h	837;"	d
+XXH_NO_INLINE	src/third_party/xxHash/xxhash.h	2435;"	d
+XXH_NO_INLINE	src/third_party/xxHash/xxhash.h	2439;"	d
+XXH_NO_INLINE	src/third_party/xxHash/xxhash.h	2442;"	d
+XXH_NO_INLINE	src/third_party/xxHash/xxhash.h	2446;"	d
+XXH_NO_INLINE	src/third_party/xxHash/xxhash.h	2449;"	d
+XXH_NO_INLINE_HINTS	src/third_party/xxHash/xxhash.h	2235;"	d
+XXH_NO_INLINE_HINTS	src/third_party/xxHash/xxhash.h	2322;"	d
+XXH_NO_INLINE_HINTS	src/third_party/xxHash/xxhash.h	2324;"	d
+XXH_NO_LONG_LONG	src/third_party/xxHash/xxhash.h	2103;"	d
+XXH_NO_LONG_LONG	src/third_party/xxHash/xxhash.h	2104;"	d
+XXH_NO_STDLIB	src/third_party/xxHash/xxhash.c	42;"	d	file:
+XXH_NO_STREAM	src/third_party/xxHash/xxhash.c	41;"	d	file:
+XXH_NO_STREAM	src/third_party/xxHash/xxhash.h	2284;"	d
+XXH_NO_STREAM	src/third_party/xxHash/xxhash.h	2285;"	d
+XXH_OK	src/third_party/xxHash/xxhash.h	/^    XXH_OK = 0, \/*!< OK *\/$/;"	e	enum:__anon37
+XXH_OK	src/third_party/xxHash/xxhash.h	425;"	d
+XXH_OLD_NAMES	src/third_party/xxHash/xxhash.h	2273;"	d
+XXH_OLD_NAMES	src/third_party/xxHash/xxhash.h	2274;"	d
+XXH_PREFETCH	src/third_party/xxHash/xxhash.h	4369;"	d
+XXH_PREFETCH	src/third_party/xxHash/xxhash.h	4372;"	d
+XXH_PREFETCH	src/third_party/xxHash/xxhash.h	4375;"	d
+XXH_PREFETCH	src/third_party/xxHash/xxhash.h	4377;"	d
+XXH_PREFETCH	src/third_party/xxHash/xxhash.h	4379;"	d
+XXH_PREFETCH_DIST	src/third_party/xxHash/xxhash.h	4907;"	d
+XXH_PREFETCH_DIST	src/third_party/xxHash/xxhash.h	4910;"	d
+XXH_PREFETCH_DIST	src/third_party/xxHash/xxhash.h	4912;"	d
+XXH_PRIME32_1	src/third_party/xxHash/xxhash.h	2918;"	d
+XXH_PRIME32_2	src/third_party/xxHash/xxhash.h	2919;"	d
+XXH_PRIME32_3	src/third_party/xxHash/xxhash.h	2920;"	d
+XXH_PRIME32_4	src/third_party/xxHash/xxhash.h	2921;"	d
+XXH_PRIME32_5	src/third_party/xxHash/xxhash.h	2922;"	d
+XXH_PRIME64_1	src/third_party/xxHash/xxhash.h	3469;"	d
+XXH_PRIME64_2	src/third_party/xxHash/xxhash.h	3470;"	d
+XXH_PRIME64_3	src/third_party/xxHash/xxhash.h	3471;"	d
+XXH_PRIME64_4	src/third_party/xxHash/xxhash.h	3472;"	d
+XXH_PRIME64_5	src/third_party/xxHash/xxhash.h	3473;"	d
+XXH_PRIVATE_API	src/third_party/xxHash/xxhash.h	307;"	d
+XXH_PRIVATE_API	src/third_party/xxHash/xxhash.h	308;"	d
+XXH_PROCESS1	src/third_party/xxHash/xxhash.h	3085;"	d
+XXH_PROCESS1	src/third_party/xxHash/xxhash.h	3159;"	d
+XXH_PROCESS1_64	src/third_party/xxHash/xxhash.h	3656;"	d
+XXH_PROCESS4	src/third_party/xxHash/xxhash.h	3090;"	d
+XXH_PROCESS4	src/third_party/xxHash/xxhash.h	3160;"	d
+XXH_PROCESS4_64	src/third_party/xxHash/xxhash.h	3657;"	d
+XXH_PROCESS8_64	src/third_party/xxHash/xxhash.h	3658;"	d
+XXH_PUBLIC_API	src/third_party/xxHash/xxhash.h	338;"	d
+XXH_PUBLIC_API	src/third_party/xxHash/xxhash.h	340;"	d
+XXH_PUBLIC_API	src/third_party/xxHash/xxhash.h	342;"	d
+XXH_PUBLIC_API	src/third_party/xxHash/xxhash.h	344;"	d
+XXH_PUBLIC_API	src/third_party/xxHash/xxhash.h	347;"	d
+XXH_PUBLIC_API	src/third_party/xxHash/xxhash.h	453;"	d
+XXH_PUBLIC_API	src/third_party/xxHash/xxhash.h	455;"	d
+XXH_PUBLIC_API	src/third_party/xxHash/xxhash.h	458;"	d
+XXH_PUBLIC_API	src/third_party/xxHash/xxhash.h	527;"	d
+XXH_PUBLIC_API	src/third_party/xxHash/xxhash.h	529;"	d
+XXH_PUBLIC_API	src/third_party/xxHash/xxhash.h	532;"	d
+XXH_PUREF	src/third_party/xxHash/xxhash.h	538;"	d
+XXH_PUREF	src/third_party/xxHash/xxhash.h	542;"	d
+XXH_RESTRICT	src/third_party/xxHash/xxhash.h	2466;"	d
+XXH_RESTRICT	src/third_party/xxHash/xxhash.h	2468;"	d
+XXH_RESTRICT	src/third_party/xxHash/xxhash.h	2477;"	d
+XXH_RESTRICT	src/third_party/xxHash/xxhash.h	2479;"	d
+XXH_RVCAST	src/third_party/xxHash/xxhash.h	5847;"	d
+XXH_RVCAST	src/third_party/xxHash/xxhash.h	5850;"	d
+XXH_RVOP	src/third_party/xxHash/xxhash.h	5846;"	d
+XXH_RVOP	src/third_party/xxHash/xxhash.h	5849;"	d
+XXH_RVV	src/third_party/xxHash/xxhash.h	1121;"	d
+XXH_SCALAR	src/third_party/xxHash/xxhash.h	1112;"	d
+XXH_SECRET_CONSUME_RATE	src/third_party/xxHash/xxhash.h	4897;"	d
+XXH_SECRET_DEFAULT_SIZE	src/third_party/xxHash/xxhash.h	4388;"	d
+XXH_SECRET_LASTACC_START	src/third_party/xxHash/xxhash.h	6258;"	d
+XXH_SECRET_MERGEACCS_START	src/third_party/xxHash/xxhash.h	6299;"	d
+XXH_SEC_ALIGN	src/third_party/xxHash/xxhash.h	4068;"	d
+XXH_SEC_ALIGN	src/third_party/xxHash/xxhash.h	4070;"	d
+XXH_SEC_ALIGN	src/third_party/xxHash/xxhash.h	4072;"	d
+XXH_SEC_ALIGN	src/third_party/xxHash/xxhash.h	4074;"	d
+XXH_SIZE_OPT	src/third_party/xxHash/xxhash.h	2183;"	d
+XXH_SIZE_OPT	src/third_party/xxHash/xxhash.h	2303;"	d
+XXH_SIZE_OPT	src/third_party/xxHash/xxhash.h	2305;"	d
+XXH_SSE2	src/third_party/xxHash/xxhash.h	1113;"	d
+XXH_STATIC	src/third_party/xxHash/xxhash.h	2453;"	d
+XXH_STATIC	src/third_party/xxHash/xxhash.h	2455;"	d
+XXH_STATIC_ASSERT	src/third_party/xxHash/xxhash.h	2521;"	d
+XXH_STATIC_ASSERT_WITH_MESSAGE	src/third_party/xxHash/xxhash.h	2515;"	d
+XXH_STATIC_ASSERT_WITH_MESSAGE	src/third_party/xxHash/xxhash.h	2517;"	d
+XXH_STATIC_ASSERT_WITH_MESSAGE	src/third_party/xxHash/xxhash.h	2519;"	d
+XXH_STATIC_LINKING_ONLY	src/third_party/xxHash/xxhash.c	39;"	d	file:
+XXH_STATIC_LINKING_ONLY	src/third_party/xxHash/xxhash.h	268;"	d
+XXH_STATIC_LINKING_ONLY	src/third_party/xxHash/xxhash.h	335;"	d
+XXH_STATIC_LINKING_ONLY	src/third_party/xxHash/xxhash.h	336;"	d
+XXH_STRIPE_LEN	src/third_party/xxHash/xxhash.h	4896;"	d
+XXH_SVE	src/third_party/xxHash/xxhash.h	1118;"	d
+XXH_TARGET_AVX2	src/third_party/xxHash/xxhash.h	5097;"	d
+XXH_TARGET_AVX512	src/third_party/xxHash/xxhash.h	4994;"	d
+XXH_TARGET_SSE2	src/third_party/xxHash/xxhash.h	5203;"	d
+XXH_UNREACHABLE	src/third_party/xxHash/xxhash.h	2771;"	d
+XXH_UNREACHABLE	src/third_party/xxHash/xxhash.h	2774;"	d
+XXH_UNREACHABLE	src/third_party/xxHash/xxhash.h	2777;"	d
+XXH_VECTOR	src/third_party/xxHash/xxhash.h	3975;"	d
+XXH_VECTOR	src/third_party/xxHash/xxhash.h	4001;"	d
+XXH_VECTOR	src/third_party/xxHash/xxhash.h	4003;"	d
+XXH_VECTOR	src/third_party/xxHash/xxhash.h	4005;"	d
+XXH_VECTOR	src/third_party/xxHash/xxhash.h	4007;"	d
+XXH_VECTOR	src/third_party/xxHash/xxhash.h	4009;"	d
+XXH_VECTOR	src/third_party/xxHash/xxhash.h	4013;"	d
+XXH_VECTOR	src/third_party/xxHash/xxhash.h	4015;"	d
+XXH_VECTOR	src/third_party/xxHash/xxhash.h	4017;"	d
+XXH_VECTOR	src/third_party/xxHash/xxhash.h	4019;"	d
+XXH_VECTOR	src/third_party/xxHash/xxhash.h	4021;"	d
+XXH_VECTOR	src/third_party/xxHash/xxhash.h	4032;"	d
+XXH_VECTOR	src/third_party/xxHash/xxhash.h	4033;"	d
+XXH_VERSION_MAJOR	src/third_party/xxHash/xxhash.h	549;"	d
+XXH_VERSION_MINOR	src/third_party/xxHash/xxhash.h	550;"	d
+XXH_VERSION_NUMBER	src/third_party/xxHash/xxhash.h	553;"	d
+XXH_VERSION_RELEASE	src/third_party/xxHash/xxhash.h	551;"	d
+XXH_VSX	src/third_party/xxHash/xxhash.h	1117;"	d
+XXH_VSX_BE	src/third_party/xxHash/xxhash.h	4281;"	d
+XXH_VSX_BE	src/third_party/xxHash/xxhash.h	4284;"	d
+XXH_VSX_BE	src/third_party/xxHash/xxhash.h	4286;"	d
+XXH_aligned	src/third_party/xxHash/xxhash.h	/^    XXH_aligned,  \/*!< Aligned *\/$/;"	e	enum:__anon43
+XXH_alignedFree	src/third_party/xxHash/xxhash.h	/^static void XXH_alignedFree(void* p)$/;"	f
+XXH_alignedMalloc	src/third_party/xxHash/xxhash.h	/^static XXH_MALLOCF void* XXH_alignedMalloc(size_t s, size_t align)$/;"	f
+XXH_alignment	src/third_party/xxHash/xxhash.h	/^} XXH_alignment;$/;"	t	typeref:enum:__anon43
+XXH_errorcode	src/third_party/xxHash/xxhash.h	/^} XXH_errorcode;$/;"	t	typeref:enum:__anon37
+XXH_errorcode	src/third_party/xxHash/xxhash.h	427;"	d
+XXH_free	src/third_party/xxHash/xxhash.h	/^static void XXH_free(void* p) { (void)p; }$/;"	f
+XXH_free	src/third_party/xxHash/xxhash.h	/^static void XXH_free(void* p) { free(p); }$/;"	f
+XXH_get32bits	src/third_party/xxHash/xxhash.h	3010;"	d
+XXH_get64bits	src/third_party/xxHash/xxhash.h	3529;"	d
+XXH_isLittleEndian	src/third_party/xxHash/xxhash.h	/^static int XXH_isLittleEndian(void)$/;"	f
+XXH_likely	src/third_party/xxHash/xxhash.h	3839;"	d
+XXH_likely	src/third_party/xxHash/xxhash.h	3842;"	d
+XXH_malloc	src/third_party/xxHash/xxhash.h	/^static XXH_CONSTF void* XXH_malloc(size_t s) { (void)s; return NULL; }$/;"	f
+XXH_malloc	src/third_party/xxHash/xxhash.h	/^static XXH_MALLOCF void* XXH_malloc(size_t s) { return malloc(s); }$/;"	f
+XXH_memcmp	src/third_party/xxHash/xxhash.h	2414;"	d
+XXH_memcpy	src/third_party/xxHash/xxhash.h	2395;"	d
+XXH_memset	src/third_party/xxHash/xxhash.h	2404;"	d
+XXH_mult32to64	src/third_party/xxHash/xxhash.h	/^XXH_mult32to64(xxh_u64 x, xxh_u64 y)$/;"	f
+XXH_mult32to64	src/third_party/xxHash/xxhash.h	4443;"	d
+XXH_mult32to64	src/third_party/xxHash/xxhash.h	4452;"	d
+XXH_mult32to64_add64	src/third_party/xxHash/xxhash.h	/^XXH_mult32to64_add64(xxh_u64 lhs, xxh_u64 rhs, xxh_u64 acc)$/;"	f
+XXH_mult64to128	src/third_party/xxHash/xxhash.h	/^XXH_mult64to128(xxh_u64 lhs, xxh_u64 rhs)$/;"	f
+XXH_read32	src/third_party/xxHash/xxhash.h	/^static xxh_u32 XXH_read32(const void* memPtr) { return *(const xxh_u32*) memPtr; }$/;"	f
+XXH_read32	src/third_party/xxHash/xxhash.h	/^static xxh_u32 XXH_read32(const void* memPtr)$/;"	f
+XXH_read32	src/third_party/xxHash/xxhash.h	/^static xxh_u32 XXH_read32(const void* ptr)$/;"	f
+XXH_read64	src/third_party/xxHash/xxhash.h	/^static xxh_u64 XXH_read64(const void* memPtr)$/;"	f
+XXH_read64	src/third_party/xxHash/xxhash.h	/^static xxh_u64 XXH_read64(const void* ptr)$/;"	f
+XXH_readBE32	src/third_party/xxHash/xxhash.h	/^XXH_FORCE_INLINE xxh_u32 XXH_readBE32(const void* memPtr)$/;"	f
+XXH_readBE32	src/third_party/xxHash/xxhash.h	/^static xxh_u32 XXH_readBE32(const void* ptr)$/;"	f
+XXH_readBE64	src/third_party/xxHash/xxhash.h	/^XXH_FORCE_INLINE xxh_u64 XXH_readBE64(const void* memPtr)$/;"	f
+XXH_readBE64	src/third_party/xxHash/xxhash.h	/^static xxh_u64 XXH_readBE64(const void* ptr)$/;"	f
+XXH_readLE32	src/third_party/xxHash/xxhash.h	/^XXH_FORCE_INLINE xxh_u32 XXH_readLE32(const void* memPtr)$/;"	f
+XXH_readLE32	src/third_party/xxHash/xxhash.h	/^XXH_FORCE_INLINE xxh_u32 XXH_readLE32(const void* ptr)$/;"	f
+XXH_readLE32_align	src/third_party/xxHash/xxhash.h	/^XXH_readLE32_align(const void* ptr, XXH_alignment align)$/;"	f
+XXH_readLE64	src/third_party/xxHash/xxhash.h	/^XXH_FORCE_INLINE xxh_u64 XXH_readLE64(const void* memPtr)$/;"	f
+XXH_readLE64	src/third_party/xxHash/xxhash.h	/^XXH_FORCE_INLINE xxh_u64 XXH_readLE64(const void* ptr)$/;"	f
+XXH_readLE64_align	src/third_party/xxHash/xxhash.h	/^XXH_readLE64_align(const void* ptr, XXH_alignment align)$/;"	f
+XXH_rotl32	src/third_party/xxHash/xxhash.h	2801;"	d
+XXH_rotl32	src/third_party/xxHash/xxhash.h	2804;"	d
+XXH_rotl32	src/third_party/xxHash/xxhash.h	2808;"	d
+XXH_rotl32	src/third_party/xxHash/xxhash.h	2811;"	d
+XXH_rotl64	src/third_party/xxHash/xxhash.h	2802;"	d
+XXH_rotl64	src/third_party/xxHash/xxhash.h	2805;"	d
+XXH_rotl64	src/third_party/xxHash/xxhash.h	2809;"	d
+XXH_rotl64	src/third_party/xxHash/xxhash.h	2812;"	d
+XXH_swap32	src/third_party/xxHash/xxhash.h	/^static xxh_u32 XXH_swap32 (xxh_u32 x)$/;"	f
+XXH_swap32	src/third_party/xxHash/xxhash.h	2824;"	d
+XXH_swap32	src/third_party/xxHash/xxhash.h	2826;"	d
+XXH_swap64	src/third_party/xxHash/xxhash.h	/^static xxh_u64 XXH_swap64(xxh_u64 x)$/;"	f
+XXH_swap64	src/third_party/xxHash/xxhash.h	3390;"	d
+XXH_swap64	src/third_party/xxHash/xxhash.h	3392;"	d
+XXH_unaligned	src/third_party/xxHash/xxhash.h	/^    XXH_unaligned \/*!< Possibly unaligned *\/$/;"	e	enum:__anon43
+XXH_unlikely	src/third_party/xxHash/xxhash.h	3840;"	d
+XXH_unlikely	src/third_party/xxHash/xxhash.h	3843;"	d
+XXH_vec_loadu	src/third_party/xxHash/xxhash.h	/^XXH_FORCE_INLINE xxh_u64x2 XXH_vec_loadu(const void *ptr)$/;"	f
+XXH_vec_mule	src/third_party/xxHash/xxhash.h	/^XXH_FORCE_INLINE xxh_u64x2 XXH_vec_mule(xxh_u32x4 a, xxh_u32x4 b)$/;"	f
+XXH_vec_mule	src/third_party/xxHash/xxhash.h	4328;"	d
+XXH_vec_mule	src/third_party/xxHash/xxhash.h	4333;"	d
+XXH_vec_mulo	src/third_party/xxHash/xxhash.h	/^XXH_FORCE_INLINE xxh_u64x2 XXH_vec_mulo(xxh_u32x4 a, xxh_u32x4 b)$/;"	f
+XXH_vec_mulo	src/third_party/xxHash/xxhash.h	4327;"	d
+XXH_vec_mulo	src/third_party/xxHash/xxhash.h	4332;"	d
+XXH_vec_revb	src/third_party/xxHash/xxhash.h	/^XXH_FORCE_INLINE xxh_u64x2 XXH_vec_revb(xxh_u64x2 val)$/;"	f
+XXH_vec_revb	src/third_party/xxHash/xxhash.h	4292;"	d
+XXH_versionNumber	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API XXH_CONSTF unsigned XXH_versionNumber (void);$/;"	p
+XXH_versionNumber	src/third_party/xxHash/xxhash.h	/^XXH_PUBLIC_API unsigned XXH_versionNumber (void) { return XXH_VERSION_NUMBER; }$/;"	f
+XXH_versionNumber	src/third_party/xxHash/xxhash.h	363;"	d
+XXH_versionNumber	src/third_party/xxHash/xxhash.h	463;"	d
+XXH_vld1q_u64	src/third_party/xxHash/xxhash.h	/^XXH_FORCE_INLINE uint64x2_t XXH_vld1q_u64(void const* ptr) \/* silence -Wcast-align *\/$/;"	f
+XXH_vld1q_u64	src/third_party/xxHash/xxhash.h	/^XXH_FORCE_INLINE uint64x2_t XXH_vld1q_u64(void const* ptr)$/;"	f
+XXH_vmlal_high_u32	src/third_party/xxHash/xxhash.h	/^XXH_vmlal_high_u32(uint64x2_t acc, uint32x4_t lhs, uint32x4_t rhs)$/;"	f
+XXH_vmlal_low_u32	src/third_party/xxHash/xxhash.h	/^XXH_vmlal_low_u32(uint64x2_t acc, uint32x4_t lhs, uint32x4_t rhs)$/;"	f
+XXH_writeLE64	src/third_party/xxHash/xxhash.h	/^XXH_FORCE_INLINE void XXH_writeLE64(void* dst, xxh_u64 v64)$/;"	f
+XXH_xorshift64	src/third_party/xxHash/xxhash.h	/^XXH_FORCE_INLINE XXH_CONSTF xxh_u64 XXH_xorshift64(xxh_u64 v64, int shift)$/;"	f
+_LASX_SHUFFLE	src/third_party/xxHash/xxhash.h	5778;"	d
+_LSX_SHUFFLE	src/third_party/xxHash/xxhash.h	5714;"	d
+a	src/base/base_math.h	/^            f32 r, g, b, a;$/;"	m	struct:__anon16::__anon17::__anon19
+abs_f32	src/base/base_intrinsics.h	/^internal inline f32 abs_f32(f32 a) {$/;"	f
+acc	src/third_party/xxHash/xxhash.h	/^   XXH32_hash_t acc[4];       \/*!< Accumulator lanes *\/$/;"	m	struct:XXH32_state_s
+acc	src/third_party/xxHash/xxhash.h	/^   XXH64_hash_t acc[4];       \/*!< Accumulator lanes *\/$/;"	m	struct:XXH64_state_s
+aoc_main	src/aoc.c	/^void aoc_main(Arena *arena, Args args) {$/;"	f
+aoc_main	src/aoc.h	/^internal void aoc_main(Arena *arena, Args args);$/;"	p
+aoc_parse_args	src/aoc.c	/^internal Args aoc_parse_args(Arena *arena, int argc, char *argv[]) {$/;"	f
+aoc_parse_args	src/aoc.h	/^internal Args aoc_parse_args(Arena *arena, int argc, char *argv[]);$/;"	p
+arena	src/base/base_arena.h	/^    Arena *arena;$/;"	m	struct:ArenaPushParams
+arena	src/base/base_arena.h	/^    Arena *arena;$/;"	m	struct:Temp
+arena_alloc	src/base/base_arena.h	37;"	d
+arena_alloc_	src/base/base_arena.c	/^internal Arena *arena_alloc_(ArenaParams params) {$/;"	f
+arena_alloc_	src/base/base_arena.h	/^internal Arena *arena_alloc_(ArenaParams params);$/;"	p
+arena_clear	src/base/base_arena.c	/^internal void arena_clear(Arena *arena) {$/;"	f
+arena_clear	src/base/base_arena.h	/^internal void arena_clear(Arena *arena);$/;"	p
+arena_count	src/thread_context/thread_context.h	/^    u32 arena_count;$/;"	m	struct:T_Context
+arena_default_commit_size	src/base/base_arena.h	/^global u64 arena_default_commit_size  = kilobytes(64);$/;"	v
+arena_default_reserve_size	src/base/base_arena.h	/^global u64 arena_default_reserve_size = gigabytes((u64)64);$/;"	v
+arena_pop_to	src/base/base_arena.c	/^internal void arena_pop_to(Arena *arena, u64 to) {$/;"	f
+arena_pop_to	src/base/base_arena.h	/^internal void arena_pop_to(Arena *arena, u64 to);$/;"	p
+arena_pos	src/base/base_arena.c	/^internal u64 arena_pos(Arena *arena) {$/;"	f
+arena_release	src/base/base_arena.c	/^internal void arena_release(Arena *arena) {$/;"	f
+arena_release	src/base/base_arena.h	/^internal void arena_release(Arena *arena);$/;"	p
+arenas	src/thread_context/thread_context.h	/^    Arena *arenas[2];$/;"	m	struct:T_Context
+array_count	src/base/base_core.h	98;"	d
+assert	src/base/base_core.h	74;"	d
+assert	src/base/base_core.h	81;"	d
+atan2_f32	src/base/base_intrinsics.h	/^internal inline f32 atan2_f32(f32 y, f32 x) {$/;"	f
+b	src/base/base_math.h	/^            f32 r, g, b, a;$/;"	m	struct:__anon16::__anon17::__anon19
+base	src/base/base_arena.h	/^    u8 *base;$/;"	m	struct:Arena
+base_pos	src/base/base_arena.h	/^    u64 base_pos;$/;"	m	struct:Arena
+bool	src/base/base_core.h	/^typedef enum { false, true } bool;$/;"	t	typeref:enum:__anon32
+bool	src/third_party/xxHash/xxhash.h	4254;"	d
+buf	src/base/base_bitmap.h	/^    u8 *buf;$/;"	m	struct:__anon31
+buf	src/base/base_bitmap.h	/^    void *buf;$/;"	m	struct:__anon30
+buffer	src/third_party/xxHash/xxhash.h	/^   unsigned char buffer[16];  \/*!< Internal buffer for partial reads. *\/$/;"	m	struct:XXH32_state_s
+buffer	src/third_party/xxHash/xxhash.h	/^   unsigned char buffer[32];  \/*!< Internal buffer for partial reads.. *\/$/;"	m	struct:XXH64_state_s
+bufferedSize	src/third_party/xxHash/xxhash.h	/^   XXH32_hash_t bufferedSize; \/*!< Amount of data in @ref buffer *\/$/;"	m	struct:XXH32_state_s
+bufferedSize	src/third_party/xxHash/xxhash.h	/^   XXH32_hash_t bufferedSize; \/*!< Amount of data in @ref buffer *\/$/;"	m	struct:XXH64_state_s
+bufferedSize	src/third_party/xxHash/xxhash.h	/^   XXH32_hash_t bufferedSize;$/;"	m	struct:XXH3_state_s
+byte_size	src/base/base_string.h	/^    u32 byte_size;$/;"	m	struct:__anon36
+ceil_f32_to_int	src/base/base_intrinsics.h	/^internal inline int ceil_f32_to_int(f32 a) {$/;"	f
+character	src/base/base_string.h	/^    u32 character;$/;"	m	struct:__anon36
+clamp	src/base/base_core.h	96;"	d
+commit_size	src/base/base_arena.h	/^    u64 commit_size;$/;"	m	struct:Arena
+commit_size	src/base/base_arena.h	/^    u64 commit_size;$/;"	m	struct:ArenaParams
+commited	src/base/base_arena.h	/^    u64 commited;$/;"	m	struct:Arena
+cos_f32	src/base/base_intrinsics.h	/^internal inline f32 cos_f32(f32 angle) {$/;"	f
+cstr_from_str8	src/base/base_string.c	/^internal char *cstr_from_str8(Arena *arena, String8 str) {$/;"	f
+cstr_from_str8	src/base/base_string.h	/^internal char *cstr_from_str8(Arena *arena, String8 str);$/;"	p
+cstr_len	src/base/base_string.c	/^internal u64 cstr_len(char *cstr) {$/;"	f
+cstr_len	src/base/base_string.h	/^internal u64 cstr_len(char *cstr);$/;"	p
+day	src/aoc.h	/^    u32 day;$/;"	m	struct:Args
+day1	src/day1.c	/^void day1(String8 in) {$/;"	f
+day2	src/day2.c	/^void day2(String8 in) {$/;"	f
+digest	src/third_party/xxHash/xxhash.h	/^    unsigned char digest[4]; \/*!< Hash bytes, big endian *\/$/;"	m	struct:__anon38
+digest	src/third_party/xxHash/xxhash.h	/^typedef struct { unsigned char digest[sizeof(XXH128_hash_t)]; } XXH128_canonical_t;$/;"	m	struct:__anon41
+digest	src/third_party/xxHash/xxhash.h	/^typedef struct { unsigned char digest[sizeof(XXH64_hash_t)]; } XXH64_canonical_t;$/;"	m	struct:__anon39
+e	src/base/base_math.h	/^        f32 e[2];$/;"	m	union:__anon10::__anon11
+e	src/base/base_math.h	/^        f32 e[2];$/;"	m	union:__anon1::__anon2
+e	src/base/base_math.h	/^        f32 e[3];$/;"	m	union:__anon13::__anon14
+e	src/base/base_math.h	/^        f32 e[4];$/;"	m	union:__anon16::__anon17
+e	src/base/base_math.h	/^        u32 e[2];$/;"	m	union:__anon4::__anon5
+e	src/base/base_math.h	/^        u64 e[2];$/;"	m	union:__anon7::__anon8
+ease_in_expo_f32	src/base/base_intrinsics.h	/^internal inline f32 ease_in_expo_f32(f32 x) {$/;"	f
+ease_out_quint_f32	src/base/base_intrinsics.h	/^internal inline f32 ease_out_quint_f32(f32 x) {$/;"	f
+expand_v3	src/base/base_math.h	42;"	d
+extSecret	src/third_party/xxHash/xxhash.h	/^   const unsigned char* extSecret;$/;"	m	struct:XXH3_state_s
+f32	src/base/base_core.h	/^typedef float f32;$/;"	t
+f64	src/base/base_core.h	/^typedef double f64;$/;"	t
+false	src/base/base_core.h	/^typedef enum { false, true } bool;$/;"	e	enum:__anon32
+filename_in	src/aoc.h	/^    String8 filename_in;$/;"	m	struct:Args
+filename_out	src/aoc.h	/^    String8 filename_out;$/;"	m	struct:Args
+find_least_significant_set_bit	src/base/base_intrinsics.h	/^internal inline FindBitResult find_least_significant_set_bit(u32 mask) {$/;"	f
+first	src/day1.c	/^    IdNode *first;$/;"	m	struct:IdSlot	file:
+floor_f32_to_int	src/base/base_intrinsics.h	/^internal inline int floor_f32_to_int(f32 a) {$/;"	f
+found	src/base/base_intrinsics.h	/^    bool found;$/;"	m	struct:__anon34
+freq	src/day1.c	/^    u32 freq;$/;"	m	struct:IdNode	file:
+g	src/base/base_math.h	/^            f32 r, g, b, a;$/;"	m	struct:__anon16::__anon17::__anon19
+gigabytes	src/base/base_core.h	89;"	d
+global	src/base/base_core.h	29;"	d
+height	src/base/base_bitmap.h	/^    u64 height;$/;"	m	struct:__anon31
+high64	src/third_party/xxHash/xxhash.h	/^    XXH64_hash_t high64;  \/*!< `value >> 64` *\/$/;"	m	struct:__anon40
+i16	src/base/base_core.h	/^typedef int16_t i16;$/;"	t
+i32	src/base/base_core.h	/^typedef int32_t i32;$/;"	t
+i64	src/base/base_core.h	/^typedef int64_t i64;$/;"	t
+i8	src/base/base_core.h	/^typedef int8_t i8;$/;"	t
+id	src/day1.c	/^    u32 id;$/;"	m	struct:IdNode	file:
+id	src/thread_context/thread_context.h	/^    u32 id;$/;"	m	struct:T_Context
+index	src/base/base_intrinsics.h	/^    u32 index;$/;"	m	struct:__anon34
+inline	src/third_party/xxHash/xxhash.h	3866;"	d
+inline	src/third_party/xxHash/xxhash.h	3868;"	d
+internal	src/base/base_core.h	28;"	d
+kSecret	src/third_party/xxHash/xxhash.h	4417;"	d
+kilobytes	src/base/base_core.h	87;"	d
+large_len	src/third_party/xxHash/xxhash.h	/^   XXH32_hash_t large_len;    \/*!< Whether the hash is >= 16 (handles @ref total_len_32 overflow) *\/$/;"	m	struct:XXH32_state_s
+last	src/day1.c	/^    IdNode *last;$/;"	m	struct:IdSlot	file:
+lerp_f32	src/base/base_intrinsics.h	/^internal inline f32 lerp_f32(f32 a, f32 b, f32 t) {$/;"	f
+local_persist	src/base/base_core.h	30;"	d
+low64	src/third_party/xxHash/xxhash.h	/^    XXH64_hash_t low64;   \/*!< `value & 0xFFFFFFFFFFFFFFFF` *\/$/;"	m	struct:__anon40
+main	src/linux_aoc.c	/^int main(int argc, char *argv[]) {$/;"	f
+max	src/base/base_core.h	92;"	d
+max	src/base/base_math.h	/^            f32 min, max;$/;"	m	struct:__anon10::__anon11::__anon12
+max	src/base/base_math.h	/^            u64 min, max;$/;"	m	struct:__anon7::__anon8::__anon9
+max	src/base/base_math.h	/^            v2 min, max;$/;"	m	struct:__anon22::__anon23::__anon24
+max	src/base/base_math.h	/^            v2u min, max;$/;"	m	struct:__anon26::__anon27::__anon28
+megabytes	src/base/base_core.h	88;"	d
+mem_commit	src/base/base_memory.h	/^internal bool mem_commit(void *base, u64 size);$/;"	p
+mem_commit	src/base/linux_base_memory.c	/^internal bool mem_commit(void *base, u64 size) {$/;"	f
+mem_copy	src/base/base_memory.h	16;"	d
+mem_decommit	src/base/base_memory.h	/^internal bool mem_decommit(void *base, u64 size);$/;"	p
+mem_decommit	src/base/linux_base_memory.c	/^internal bool mem_decommit(void *base, u64 size) {$/;"	f
+mem_move	src/base/base_memory.h	17;"	d
+mem_release	src/base/base_memory.h	/^internal bool mem_release(void *base, u64 size);$/;"	p
+mem_release	src/base/linux_base_memory.c	/^internal bool mem_release(void *base, u64 size) {$/;"	f
+mem_reserve	src/base/base_memory.h	/^internal void *mem_reserve(u64 size);$/;"	p
+mem_reserve	src/base/linux_base_memory.c	/^internal void *mem_reserve(u64 size) {$/;"	f
+mem_set	src/base/base_memory.h	14;"	d
+mem_zero	src/base/base_arena.h	/^    bool mem_zero;$/;"	m	struct:ArenaPushParams
+mem_zero	src/base/base_memory.h	15;"	d
+min	src/base/base_core.h	93;"	d
+min	src/base/base_math.h	/^            f32 min, max;$/;"	m	struct:__anon10::__anon11::__anon12
+min	src/base/base_math.h	/^            u64 min, max;$/;"	m	struct:__anon7::__anon8::__anon9
+min	src/base/base_math.h	/^            v2 min, max;$/;"	m	struct:__anon22::__anon23::__anon24
+min	src/base/base_math.h	/^            v2u min, max;$/;"	m	struct:__anon26::__anon27::__anon28
+n	src/day1.c	/^    u32 n;$/;"	m	struct:IdMap	file:
+nbStripesPerBlock	src/third_party/xxHash/xxhash.h	/^   size_t nbStripesPerBlock;$/;"	m	struct:XXH3_state_s
+nbStripesSoFar	src/third_party/xxHash/xxhash.h	/^   size_t nbStripesSoFar;$/;"	m	struct:XXH3_state_s
+next	src/day1.c	/^    IdNode *next;$/;"	m	struct:IdNode	file:
+performance_counter	src/base/base_perf.h	/^i64 performance_counter(void);$/;"	p
+performance_counter	src/base/linux_base_perf.c	/^i64 performance_counter(void) {$/;"	f
+performance_frequency	src/base/base_perf.h	/^u64 performance_frequency(void);$/;"	p
+performance_frequency	src/base/linux_base_perf.c	/^u64 performance_frequency(void) {$/;"	f
+pixel	src/third_party/xxHash/xxhash.h	4256;"	d
+placeholder	src/base/base_core.h	/^    int placeholder;$/;"	m	struct:__anon33
+pos	src/base/base_arena.h	/^    u64 pos;$/;"	m	struct:Arena
+pos	src/base/base_arena.h	/^    u64 pos;$/;"	m	struct:Temp
+positions	src/day2.c	/^u8 positions[256] = {$/;"	v
+pow_f32	src/base/base_intrinsics.h	/^internal inline f32 pow_f32(f32 x, f32 y) {$/;"	f
+push_array	src/base/base_arena.h	67;"	d
+push_size	src/base/base_arena.h	63;"	d
+push_size_	src/base/base_arena.c	/^internal void *push_size_(ArenaPushParams params) {$/;"	f
+push_size_	src/base/base_arena.h	/^internal void *push_size_(ArenaPushParams params); $/;"	p
+push_struct	src/base/base_arena.h	66;"	d
+r	src/base/base_math.h	/^            f32 r, g, b, a;$/;"	m	struct:__anon16::__anon17::__anon19
+read_entire_file	src/base/base_file.h	/^String8 read_entire_file(Arena *arena, char *filename);$/;"	p
+read_entire_file	src/base/linux_base_file.c	/^String8 read_entire_file(Arena *arena, char *filename) {$/;"	f
+rect2_center_dim	src/base/base_math.c	/^internal inline Rect2 rect2_center_dim(v2 center, v2 dim) {$/;"	f
+rect2_center_dim	src/base/base_math.h	/^internal inline Rect2 rect2_center_dim(v2 center, v2 dim);$/;"	p
+rect2_center_halfdim	src/base/base_math.c	/^internal inline Rect2 rect2_center_halfdim(v2 center, v2 halfdim) {$/;"	f
+rect2_center_halfdim	src/base/base_math.h	/^internal inline Rect2 rect2_center_halfdim(v2 center, v2 halfdim);$/;"	p
+rect2_dim	src/base/base_math.c	/^internal inline v2 rect2_dim(Rect2 rect) {$/;"	f
+rect2_dim	src/base/base_math.h	/^internal inline v2 rect2_dim(Rect2 rect);$/;"	p
+rect2_min_dim	src/base/base_math.c	/^internal inline Rect2 rect2_min_dim(v2 min, v2 dim) {$/;"	f
+rect2_min_dim	src/base/base_math.h	/^internal inline Rect2 rect2_min_dim(v2 min, v2 dim);$/;"	p
+rect2_min_max	src/base/base_math.c	/^internal inline Rect2 rect2_min_max(v2 min, v2 max) {$/;"	f
+rect2_min_max	src/base/base_math.h	/^internal inline Rect2 rect2_min_max(v2 min, v2 max);$/;"	p
+rect2_overlap	src/base/base_math.c	/^internal inline bool rect2_overlap(Rect2 a, Rect2 b) {$/;"	f
+rect2_overlap	src/base/base_math.h	/^internal inline bool rect2_overlap(Rect2 a, Rect2 b);$/;"	p
+rect2_test_inside	src/base/base_math.c	/^internal inline bool rect2_test_inside(Rect2 rect, v2 test) {$/;"	f
+rect2_test_inside	src/base/base_math.h	/^internal inline bool rect2_test_inside(Rect2 rect, v2 test);$/;"	p
+reflect	src/base/base_math.c	/^internal inline v2 reflect(v2 a, v2 normal, f32 bounce) {$/;"	f
+reserve_size	src/base/base_arena.h	/^    u64 reserve_size;$/;"	m	struct:Arena
+reserve_size	src/base/base_arena.h	/^    u64 reserve_size;$/;"	m	struct:ArenaParams
+reserved	src/third_party/xxHash/xxhash.h	/^   XXH32_hash_t reserved;     \/*!< Reserved field. Do not read nor write to it. *\/$/;"	m	struct:XXH32_state_s
+reserved32	src/third_party/xxHash/xxhash.h	/^   XXH32_hash_t reserved32;   \/*!< Reserved field, needed for padding anyways*\/$/;"	m	struct:XXH64_state_s
+reserved64	src/third_party/xxHash/xxhash.h	/^   XXH64_hash_t reserved64;   \/*!< Reserved field. Do not read or write to it. *\/$/;"	m	struct:XXH64_state_s
+reserved64	src/third_party/xxHash/xxhash.h	/^   XXH64_hash_t reserved64;$/;"	m	struct:XXH3_state_s
+rng2u	src/base/base_math.c	/^internal inline Rng2u rng2u(v2u a, v2u b) {$/;"	f
+rng2u	src/base/base_math.h	/^internal inline Rng2u rng2u(v2u a, v2u b);$/;"	p
+round_f32_to_int	src/base/base_intrinsics.h	/^internal inline int round_f32_to_int(f32 a) {$/;"	f
+scratch_begin	src/thread_context/thread_context.c	/^internal Temp scratch_begin(Arena **conflicts, u32 n) {$/;"	f
+scratch_begin	src/thread_context/thread_context.h	/^internal Temp scratch_begin(Arena **conflicts, u32 n);$/;"	p
+scratch_end	src/thread_context/thread_context.h	17;"	d
+secretLimit	src/third_party/xxHash/xxhash.h	/^   size_t secretLimit;$/;"	m	struct:XXH3_state_s
+seed	src/third_party/xxHash/xxhash.h	/^   XXH64_hash_t seed;$/;"	m	struct:XXH3_state_s
+sign_int	src/base/base_intrinsics.h	/^internal inline int sign_int(int val) {$/;"	f
+sin_f32	src/base/base_intrinsics.h	/^internal inline f32 sin_f32(f32 angle) {$/;"	f
+size	src/base/base_arena.h	/^    u64 size;$/;"	m	struct:ArenaPushParams
+size	src/base/base_bitmap.h	/^    u64 size;$/;"	m	struct:__anon30
+size	src/base/base_bitmap.h	/^    u64 size;$/;"	m	struct:__anon31
+size	src/base/base_string.h	/^    u64 size;$/;"	m	struct:__anon35
+sqrt_f32	src/base/base_intrinsics.h	/^internal inline f32 sqrt_f32(f32 a) {$/;"	f
+square_f32	src/base/base_intrinsics.h	/^internal inline f32 square_f32(f32 a) {$/;"	f
+str	src/base/base_string.h	/^    u8 *str;$/;"	m	struct:__anon35
+str8	src/base/base_string.c	/^internal String8 str8(u8 *str, u64 size) {$/;"	f
+str8	src/base/base_string.h	/^internal String8 str8(u8 *str, u64 size);$/;"	p
+str8_cat	src/base/base_string.c	/^internal String8 str8_cat(Arena *arena, String8 a, String8 b) {$/;"	f
+str8_cat	src/base/base_string.h	/^internal String8 str8_cat(Arena *arena, String8 a, String8 b);$/;"	p
+str8_copy	src/base/base_string.c	/^internal String8 str8_copy(Arena *arena, String8 str) {$/;"	f
+str8_copy	src/base/base_string.h	/^internal String8 str8_copy(Arena *arena, String8 str);$/;"	p
+str8_djb2_u64_seed	src/base/base_string.c	/^internal u64 str8_djb2_u64_seed(String8 str, u64 seed) {$/;"	f
+str8_eq	src/base/base_string.c	/^internal bool str8_eq(String8 a, String8 b) {$/;"	f
+str8_eq	src/base/base_string.h	/^internal bool str8_eq(String8 a, String8 b);$/;"	p
+str8_from_cstr	src/base/base_string.c	/^internal String8 str8_from_cstr(char *cstr) {$/;"	f
+str8_from_cstr	src/base/base_string.h	/^internal String8 str8_from_cstr(char *cstr);$/;"	p
+str8_from_f32	src/base/base_string.c	/^internal String8 str8_from_f32(Arena *arena, f32 v, u32 n_decimals) {$/;"	f
+str8_from_f32	src/base/base_string.h	/^internal String8 str8_from_f32(Arena *arena, f32 v, u32 n_decimals);$/;"	p
+str8_from_f64	src/base/base_string.h	/^internal String8 str8_from_f64(Arena *arena, f32 v, u32 n_decimals);$/;"	p
+str8_from_u32	src/base/base_string.c	/^internal String8 str8_from_u32(Arena *arena, u32 v) {$/;"	f
+str8_from_u32	src/base/base_string.h	/^internal String8 str8_from_u32(Arena *arena, u32 v);$/;"	p
+str8_from_u64	src/base/base_string.c	/^internal String8 str8_from_u64(Arena *arena, u64 v) {$/;"	f
+str8_from_u64	src/base/base_string.h	/^internal String8 str8_from_u64(Arena *arena, u64 v);$/;"	p
+str8_hash_u64	src/base/base_string.c	/^internal u64 str8_hash_u64(String8 str) {$/;"	f
+str8_hash_u64	src/base/base_string.h	/^internal u64 str8_hash_u64(String8 str);$/;"	p
+str8_hash_u64_seed	src/base/base_string.c	/^internal u64 str8_hash_u64_seed(String8 str, u64 seed) {$/;"	f
+str8_hash_u64_seed	src/base/base_string.h	/^internal u64 str8_hash_u64_seed(String8 str, u64 seed);$/;"	p
+str8_skip	src/base/base_string.c	/^internal String8 str8_skip(String8 str, u64 n) {$/;"	f
+str8_skip	src/base/base_string.h	/^internal String8 str8_skip(String8 str, u64 n);$/;"	p
+str8_strip	src/base/base_string.c	/^internal String8 str8_strip(String8 v) {$/;"	f
+str8_strip	src/base/base_string.h	/^internal String8 str8_strip(String8 v);$/;"	p
+str8_strip_left	src/base/base_string.c	/^internal String8 str8_strip_left(String8 v) {$/;"	f
+str8_strip_left	src/base/base_string.h	/^internal String8 str8_strip_left(String8 v);$/;"	p
+str8_strip_right	src/base/base_string.c	/^internal String8 str8_strip_right(String8 v) {$/;"	f
+str8_strip_right	src/base/base_string.h	/^internal String8 str8_strip_right(String8 v);$/;"	p
+str8_xxh3_u64	src/base/base_string.c	/^internal u64 str8_xxh3_u64(String8 str, u64 seed) {$/;"	f
+stride	src/base/base_bitmap.h	/^    u64 stride;$/;"	m	struct:__anon31
+t_context	src/thread_context/thread_context.c	/^thread_static T_Context *t_context = 0;$/;"	v
+t_context_init	src/thread_context/thread_context.c	/^internal void t_context_init(u32 id) {$/;"	f
+t_context_init	src/thread_context/thread_context.h	/^internal void t_context_init(u32 id);$/;"	p
+t_get_n_logical_cores	src/thread_context/linux/thread_context_linux.c	/^internal u32 t_get_n_logical_cores(void) {$/;"	f
+t_get_n_logical_cores	src/thread_context/thread_context.h	/^internal u32 t_get_n_logical_cores(void);$/;"	p
+table	src/day1.c	/^    IdSlot *table;$/;"	m	struct:IdMap	file:
+temp_begin	src/base/base_arena.c	/^internal Temp temp_begin(Arena *arena) {$/;"	f
+temp_begin	src/base/base_arena.h	/^internal Temp temp_begin(Arena *arena);$/;"	p
+temp_end	src/base/base_arena.c	/^internal void temp_end(Temp temp) {$/;"	f
+temp_end	src/base/base_arena.h	/^internal void temp_end(Temp temp);$/;"	p
+terabytes	src/base/base_core.h	90;"	d
+thread_static	src/base/base_core.h	33;"	d
+thread_static	src/base/base_core.h	35;"	d
+top3	src/day1.c	/^    IdNode *top3[3];$/;"	m	struct:IdMap	file:
+totalLen	src/third_party/xxHash/xxhash.h	/^   XXH64_hash_t totalLen;$/;"	m	struct:XXH3_state_s
+total_len	src/third_party/xxHash/xxhash.h	/^   XXH64_hash_t total_len;    \/*!< Total length hashed. This is always 64-bit. *\/$/;"	m	struct:XXH64_state_s
+total_len_32	src/third_party/xxHash/xxhash.h	/^   XXH32_hash_t total_len_32; \/*!< Total length hashed, modulo 2^32 *\/$/;"	m	struct:XXH32_state_s
+true	src/base/base_core.h	/^typedef enum { false, true } bool;$/;"	e	enum:__anon32
+truncate_f32_to_int	src/base/base_intrinsics.h	/^internal inline int truncate_f32_to_int(f32 a) {$/;"	f
+u16	src/base/base_core.h	/^typedef uint16_t u16;$/;"	t
+u32	src/base/base_core.h	/^typedef uint32_t u32;$/;"	t
+u32	src/third_party/xxHash/xxhash.h	/^typedef union { xxh_u32 u32; xxh_u64 u64; } __attribute__((__packed__)) unalign64;$/;"	m	union:__anon44
+u32	src/third_party/xxHash/xxhash.h	/^typedef union { xxh_u32 u32; } __attribute__((__packed__)) unalign;$/;"	m	union:__anon42
+u32_from_str8	src/base/base_string.c	/^internal bool u32_from_str8(String8 str, u32 *result) {$/;"	f
+u32_from_str8	src/base/base_string.h	/^internal bool u32_from_str8(String8 str, u32 *result);$/;"	p
+u64	src/base/base_core.h	/^typedef uint64_t u64;$/;"	t
+u64	src/third_party/xxHash/xxhash.h	/^typedef union { xxh_u32 u32; xxh_u64 u64; } __attribute__((__packed__)) unalign64;$/;"	m	union:__anon44
+u8	src/base/base_core.h	/^typedef uint8_t u8;$/;"	t
+u8_is_whitespace	src/base/base_string.c	/^internal inline bool u8_is_whitespace(u8 c) {$/;"	f
+u8_is_whitespace	src/base/base_string.h	/^internal inline bool u8_is_whitespace(u8 c);$/;"	p
+u8_is_word_delim	src/base/base_string.c	/^internal inline bool u8_is_word_delim(u8 c) {$/;"	f
+u8_is_word_delim	src/base/base_string.h	/^internal inline bool u8_is_word_delim(u8 c);$/;"	p
+unalign	src/third_party/xxHash/xxhash.h	/^typedef union { xxh_u32 u32; } __attribute__((__packed__)) unalign;$/;"	t	typeref:union:__anon42
+unalign64	src/third_party/xxHash/xxhash.h	/^typedef union { xxh_u32 u32; xxh_u64 u64; } __attribute__((__packed__)) unalign64;$/;"	t	typeref:union:__anon44
+useSeed	src/third_party/xxHash/xxhash.h	/^   XXH32_hash_t useSeed;$/;"	m	struct:XXH3_state_s
+utf8_byte_class	src/base/base_string.c	278;"	d	file:
+utf8_byte_class_data_mask	src/base/base_string.c	/^internal u32 utf8_byte_class_data_mask[5] = {$/;"	v
+utf8_byte_class_map	src/base/base_string.c	/^internal int utf8_byte_class_map[32] = {$/;"	v
+utf8_byte_class_mask	src/base/base_string.c	/^internal u32 utf8_byte_class_mask[5] = {$/;"	v
+utf8_byte_is_continuation	src/base/base_string.c	/^internal inline bool utf8_byte_is_continuation(u8 byte) {$/;"	f
+utf8_byte_is_continuation	src/base/base_string.h	/^internal inline bool utf8_byte_is_continuation(u8 byte);$/;"	p
+utf8_byte_is_header	src/base/base_string.c	/^internal inline bool utf8_byte_is_header(u8 byte) {$/;"	f
+utf8_byte_is_header	src/base/base_string.h	/^internal inline bool utf8_byte_is_header(u8 byte);$/;"	p
+utf8_decode	src/base/base_string.c	/^internal UnicodeCodepoint utf8_decode(u8 *base, u64 max_size) {$/;"	f
+utf8_decode	src/base/base_string.h	/^internal UnicodeCodepoint utf8_decode(u8 *base, u64 max_size);$/;"	p
+utf8_encode	src/base/base_string.c	/^internal u32 utf8_encode(u32 character, u8 *dst) {$/;"	f
+utf8_encode	src/base/base_string.h	/^internal u32 utf8_encode(u32 character, u8 *dst);$/;"	p
+utf8_scan_codepoints	src/base/base_string.c	/^internal i32 utf8_scan_codepoints(String8 str, u32 at, i32 delta) {$/;"	f
+utf8_scan_codepoints	src/base/base_string.h	/^internal i32 utf8_scan_codepoints(String8 str, u32 at, i32 delta);$/;"	p
+utf8_scan_words	src/base/base_string.c	/^internal i32 utf8_scan_words(String8 str, u32 at, i32 delta) {$/;"	f
+utf8_scan_words	src/base/base_string.h	/^internal i32 utf8_scan_words(String8 str, u32 at, i32 delta);$/;"	p
+v2	src/base/base_math.h	/^} v2;$/;"	t	typeref:struct:__anon1
+v2_add	src/base/base_math.c	/^internal inline v2 v2_add(v2 a, v2 b) {$/;"	f
+v2_add	src/base/base_math.h	/^internal inline v2 v2_add(v2 a, v2 b);$/;"	p
+v2_dot	src/base/base_math.c	/^internal inline f32 v2_dot(v2 a, v2 b) {$/;"	f
+v2_dot	src/base/base_math.h	/^internal inline f32 v2_dot(v2 a, v2 b);$/;"	p
+v2_length2	src/base/base_math.c	/^internal inline f32 v2_length2(v2 v) {$/;"	f
+v2_length2	src/base/base_math.h	/^internal inline f32 v2_length2(v2 v);$/;"	p
+v2_neg	src/base/base_math.c	/^internal inline v2 v2_neg(v2 a) {$/;"	f
+v2_neg	src/base/base_math.h	/^internal inline v2 v2_neg(v2 a);$/;"	p
+v2_reflect	src/base/base_math.h	/^internal inline v2 v2_reflect(v2 a, v2 normal, f32 bounce);$/;"	p
+v2_sdiv	src/base/base_math.c	/^internal inline v2 v2_sdiv(v2 a, f32 m) {$/;"	f
+v2_sdiv	src/base/base_math.h	/^internal inline v2 v2_sdiv(v2 a, f32 m);$/;"	p
+v2_smul	src/base/base_math.c	/^internal inline v2 v2_smul(v2 a, f32 m) {$/;"	f
+v2_smul	src/base/base_math.h	/^internal inline v2 v2_smul(v2 a, f32 m);$/;"	p
+v2_sub	src/base/base_math.c	/^internal inline v2 v2_sub(v2 a, v2 b) {$/;"	f
+v2_sub	src/base/base_math.h	/^internal inline v2 v2_sub(v2 a, v2 b);$/;"	p
+v2_vmul	src/base/base_math.c	/^internal inline v2 v2_vmul(v2 a, v2 b) {$/;"	f
+v2_vmul	src/base/base_math.h	/^internal inline v2 v2_vmul(v2 a, v2 b);$/;"	p
+v2u	src/base/base_math.h	/^} v2u;$/;"	t	typeref:struct:__anon4
+v2u_add	src/base/base_math.c	/^internal inline v2u v2u_add(v2u a, v2u b) {$/;"	f
+v2u_add	src/base/base_math.h	/^internal inline v2u v2u_add(v2u a, v2u b);$/;"	p
+v2u_equal	src/base/base_math.c	/^internal inline bool v2u_equal(v2u a, v2u b) {$/;"	f
+v2u_equal	src/base/base_math.h	/^internal inline bool v2u_equal(v2u a, v2u b);$/;"	p
+v2u_sdiv	src/base/base_math.c	/^internal inline v2u v2u_sdiv(v2u a, u32 m) {$/;"	f
+v2u_sdiv	src/base/base_math.h	/^internal inline v2u v2u_sdiv(v2u a, u32 m);$/;"	p
+v2u_smul	src/base/base_math.c	/^internal inline v2u v2u_smul(v2u a, u32 m) {$/;"	f
+v2u_smul	src/base/base_math.h	/^internal inline v2u v2u_smul(v2u a, u32 m);$/;"	p
+v2u_sub	src/base/base_math.c	/^internal inline v2u v2u_sub(v2u a, v2u b) {$/;"	f
+v2u_sub	src/base/base_math.h	/^internal inline v2u v2u_sub(v2u a, v2u b);$/;"	p
+v2u_vmul	src/base/base_math.c	/^internal inline v2u v2u_vmul(v2u a, v2u b) {$/;"	f
+v2u_vmul	src/base/base_math.h	/^internal inline v2u v2u_vmul(v2u a, v2u b);$/;"	p
+v3	src/base/base_math.h	/^} v3;$/;"	t	typeref:struct:__anon13
+v4	src/base/base_math.h	/^} v4;$/;"	t	typeref:struct:__anon16
+v4_add	src/base/base_math.c	/^internal inline v4 v4_add(v4 a, v4 b) {$/;"	f
+v4_add	src/base/base_math.h	/^internal inline v4 v4_add(v4 a, v4 b);$/;"	p
+v4_dot	src/base/base_math.c	/^internal inline f32 v4_dot(v4 a, v4 b) {$/;"	f
+v4_dot	src/base/base_math.h	/^internal inline f32 v4_dot(v4 a, v4 b);$/;"	p
+v4_length2	src/base/base_math.c	/^internal inline f32 v4_length2(v4 v) {$/;"	f
+v4_length2	src/base/base_math.h	/^internal inline f32 v4_length2(v4 v);$/;"	p
+v4_lerp	src/base/base_math.c	/^internal inline v4 v4_lerp(v4 a, v4 b, f32 t) {$/;"	f
+v4_lerp	src/base/base_math.h	/^internal inline v4 v4_lerp(v4 a, v4 b, f32 t);$/;"	p
+v4_neg	src/base/base_math.c	/^internal inline v4 v4_neg(v4 a) {$/;"	f
+v4_neg	src/base/base_math.h	/^internal inline v4 v4_neg(v4 a);$/;"	p
+v4_sdiv	src/base/base_math.c	/^internal inline v4 v4_sdiv(v4 a, f32 m) {$/;"	f
+v4_sdiv	src/base/base_math.h	/^internal inline v4 v4_sdiv(v4 a, f32 m);$/;"	p
+v4_smul	src/base/base_math.c	/^internal inline v4 v4_smul(v4 a, f32 m) {$/;"	f
+v4_smul	src/base/base_math.h	/^internal inline v4 v4_smul(v4 a, f32 m);$/;"	p
+v4_sub	src/base/base_math.c	/^internal inline v4 v4_sub(v4 a, v4 b) {$/;"	f
+v4_sub	src/base/base_math.h	/^internal inline v4 v4_sub(v4 a, v4 b);$/;"	p
+v4_vmul	src/base/base_math.c	/^internal inline v4 v4_vmul(v4 a, v4 b) {$/;"	f
+v4_vmul	src/base/base_math.h	/^internal inline v4 v4_vmul(v4 a, v4 b);$/;"	p
+vector	src/third_party/xxHash/xxhash.h	4255;"	d
+w	src/base/base_math.h	/^            f32 x, y, z, w;$/;"	m	struct:__anon16::__anon17::__anon18
+w_	src/base/base_math.h	/^            f32 w_;$/;"	m	struct:__anon16::__anon17::__anon21
+width	src/base/base_bitmap.h	/^    u64 width;$/;"	m	struct:__anon31
+write_entire_file	src/base/base_file.h	/^bool write_entire_file(char *filename, String8 content);$/;"	p
+write_entire_file	src/base/linux_base_file.c	/^bool write_entire_file(char *filename, String8 content) {$/;"	f
+x	src/base/base_math.h	/^            f32 x, y, z, w;$/;"	m	struct:__anon16::__anon17::__anon18
+x	src/base/base_math.h	/^            f32 x, y, z;$/;"	m	struct:__anon13::__anon14::__anon15
+x	src/base/base_math.h	/^            f32 x, y;$/;"	m	struct:__anon1::__anon2::__anon3
+x	src/base/base_math.h	/^            u32 x, y;$/;"	m	struct:__anon4::__anon5::__anon6
+xmax	src/base/base_math.h	/^            u32 xmin, ymin, xmax, ymax;$/;"	m	struct:__anon26::__anon27::__anon29
+xmin	src/base/base_math.h	/^            u32 xmin, ymin, xmax, ymax;$/;"	m	struct:__anon26::__anon27::__anon29
+xxh_i64	src/third_party/xxHash/xxhash.h	/^    typedef int64_t xxh_i64;$/;"	t
+xxh_i64	src/third_party/xxHash/xxhash.h	/^    typedef long long xxh_i64;$/;"	t
+xxh_u32	src/third_party/xxHash/xxhash.h	/^typedef XXH32_hash_t xxh_u32;$/;"	t
+xxh_u32x4	src/third_party/xxHash/xxhash.h	/^typedef __vector unsigned xxh_u32x4;$/;"	t
+xxh_u64	src/third_party/xxHash/xxhash.h	/^typedef XXH64_hash_t xxh_u64;$/;"	t
+xxh_u64x2	src/third_party/xxHash/xxhash.h	/^typedef __vector unsigned long long xxh_u64x2;$/;"	t
+xxh_u8	src/third_party/xxHash/xxhash.h	/^    typedef uint8_t xxh_u8;$/;"	t
+xxh_u8	src/third_party/xxHash/xxhash.h	/^    typedef unsigned char xxh_u8;$/;"	t
+xxh_u8x16	src/third_party/xxHash/xxhash.h	/^typedef __vector unsigned char xxh_u8x16;$/;"	t
+xy	src/base/base_math.h	/^            v2 xy, zw;$/;"	m	struct:__anon16::__anon17::__anon20
+xyz	src/base/base_math.h	/^            v3 xyz;$/;"	m	struct:__anon16::__anon17::__anon21
+y	src/base/base_math.h	/^            f32 x, y, z, w;$/;"	m	struct:__anon16::__anon17::__anon18
+y	src/base/base_math.h	/^            f32 x, y, z;$/;"	m	struct:__anon13::__anon14::__anon15
+y	src/base/base_math.h	/^            f32 x, y;$/;"	m	struct:__anon1::__anon2::__anon3
+y	src/base/base_math.h	/^            u32 x, y;$/;"	m	struct:__anon4::__anon5::__anon6
+ymax	src/base/base_math.h	/^            u32 xmin, ymin, xmax, ymax;$/;"	m	struct:__anon26::__anon27::__anon29
+ymin	src/base/base_math.h	/^            u32 xmin, ymin, xmax, ymax;$/;"	m	struct:__anon26::__anon27::__anon29
+z	src/base/base_math.h	/^            f32 x, y, z, w;$/;"	m	struct:__anon16::__anon17::__anon18
+z	src/base/base_math.h	/^            f32 x, y, z;$/;"	m	struct:__anon13::__anon14::__anon15
+zw	src/base/base_math.h	/^            v2 xy, zw;$/;"	m	struct:__anon16::__anon17::__anon20
